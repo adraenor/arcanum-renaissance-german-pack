@@ -1,0 +1,23 @@
+Arcanum – Von Dampfmaschinen und Magie
+
+Spiel von Troika Games, veröffentlicht von Sierra.
+Texte und Sprachaufnahmen der deutschen Ausgabe. Unser Dank gilt allen
+Beteiligten an Übersetzung, Dialogregie, Aufnahme und Synchronisation.
+
+Drog Black Tooth stellt die deutsche Lokalisierung als Differenzpatch
+für die englische Ausgabe bereit.
+https://terra-arcanum.com/drog/languages.html
+SHA-256 des German Localization Package
+aee0e12c65b721d5fa1fcec606e36ed3c195d767edf2c8fc657bb3bd0bc3800b
+
+Unofficial Arcanum Patch 2.0.2 und Race Mod von Drog Black Tooth.
+UAP Hotfixes 1.2.0 von Dergash.
+Gegenstandsbeschreibungen von SCARaw, siehe AID.txt.
+
+Arcanum Renaissance
+Anpassungen an UAP und Hotfixes, Benutzeroberfläche, Tutorial, Häuser,
+Hintergründe und Untertitel. Die Untertitel der Schlussbilder folgen den
+deutschen Sprachaufnahmen. Die Filme behalten ihre ursprüngliche Tonspur.
+
+Alle Rechte an den Originaltexten und Aufnahmen verbleiben bei den jeweiligen
+Rechteinhabern.

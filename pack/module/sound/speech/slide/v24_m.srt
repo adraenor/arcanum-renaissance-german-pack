@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:03,320
+Der Tod von König Loghaire Donnerstein wurde von allen
+
+2
+00:00:03,320 --> 00:00:06,800
+Zwergen Arcanums als schmerzlicher Verlust empfunden.
+
+3
+00:00:06,800 --> 00:00:12,280
+Man sang Lieder über seine Tapferkeit und wie er sein Volk und seine Welt verteidigt hatte.
+
+4
+00:00:12,280 --> 00:00:18,340
+Sein Sohn Randver trat in die Fußstapfen seines Vaters und wurde ein großer König,
+
+5
+00:00:18,340 --> 00:00:21,684
+den das Volk als weisen, gütigen Führer verehrte.

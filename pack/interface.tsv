@@ -1,0 +1,1264 @@
+  ·  Insufficient AP	  ·  Nicht genug AP
+  ·  Insufficient fatigue	  ·  Nicht genug Energie
+  ·  Line of sight blocked	  ·  Sichtlinie blockiert
+%s cannot take this item.	%s kann diesen Gegenstand nicht nehmen.
+%s cannot use this item.	%s kann diesen Gegenstand nicht benutzen.
+%s: %d. The weapon needs %d. Each missing point takes 5 off the chance to hit. Damage and speed do not change.	%s: %d. Die Waffe erfordert %d. Pro fehlendem Punkt sinkt die Trefferchance um 5. Schaden und Schnelligkeit bleiben gleich.
+%s: item menu or quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: [LS]. %s / %s / Start: skip a movie.	%s: Gegenstandsmenü oder Schnellleiste. %s: benutzen oder übergeben. L3: alles nehmen, Zug beenden oder Figur wechseln. R3: nächstes Ziel. Inventar: LT/RT zum Filtern. Karte: [LS]. %s / %s / Start: Film überspringen.
+(@i55@:+20%, OtherRes:-50%) @s4@:(+1) MC:80	(@i55@:+20%, andere Res.:-50%) @s4@:(+1) Mag. Komplexität:80
+(Casts @p22@ every 5 sec on everyone in area) MC:100	(Wirkt alle 5 Sek. @p22@ auf alle im Umkreis) Mag. Komplexität:100
++2 to All Stats for 27 min.	+2 auf alle Attribute für 27 Min.
++2 to Mental Stats for 27 min.	+2 auf geistige Attribute für 27 Min.
++2 to Mental Stats for 27 min.[Crafting]	+2 auf geistige Attribute für 27 Min. [Herstellung]
++2 to Physical Stats for 27 min. [Crafting]	+2 auf körperliche Attribute für 27 Min. [Herstellung]
++25 max. Health, +25 max. Fatigue for 60 sec.	+25 max. Lebenspunkte, +25 max. Energie für 60 Sek.
++290 Poison Level to the target [Crafting]	Giftstufe des Ziels +290 [Herstellung]
++70 Poison Level to the target [Crafting]	Giftstufe des Ziels +70 [Herstellung]
++70 Poison Level to the target [Quest]	Giftstufe des Ziels +70 [Auftrag]
+10–2000 characters. Message and version sent to the developer.	10–2000 Zeichen. Nachricht und Version gehen an den Entwickler.
+1pt heal every 4 sec. for 100 sec. [Crafting]	Heilt 100 Sek. lang alle 4 Sek. 1 Punkt. [Herstellung]
+3x3 fire curtain for 10 sec., damages everyone [Crafting]	Feuerwand (3x3) für 10 Sek., schadet allen [Herstellung]
+3x3 smoke veil for 10 sec. stops ranged attacks [Crafting]	Rauchschleier (3x3) für 10 Sek., blockiert Fernangriffe [Herstellung]
+5 to 10 min depending on your PC  ·  About 8 GB on disk, plus temporary space	Je nach PC 5 bis 10 Min.  ·  Etwa 8 GB Speicherplatz plus temporäre Dateien
+< Previous	< Zurück
+< Transfer all	< Alles übertragen
+@i43@:1-1 @i44@:1-3 @i28@ (free/occupied off hand):6/8 [Crafting]	@i43@:1-1 @i44@:1-3 @i28@ (Nebenhand frei/belegt):6/8 [Herstellung]
+@i43@:1-10 @i44@:1-10 @i46@:5 @i28@:11 TC:30	@i43@:1-10 @i44@:1-10 @i46@:5 @i28@:11 Tech. Komplexität:30
+@i43@:1-10 @i44@:1-3 @i45@:-5 @i46@:15 @i28@:8 TC:30	@i43@:1-10 @i44@:1-3 @i45@:-5 @i46@:15 @i28@:8 Tech. Komplexität:30
+@i43@:1-10 @i44@:1-3 @i46@:20 @i28@ (free/occupied off hand):6/8	@i43@:1-10 @i44@:1-3 @i46@:20 @i28@ (Nebenhand frei/belegt):6/8
+@i43@:1-10 @i44@:1-3 @i46@:20 @i28@ (free/occupied off hand):6/8 TC:5	@i43@:1-10 @i44@:1-3 @i46@:20 @i28@ (Nebenhand frei/belegt):6/8 Tech. Komplexität:5
+@i43@:1-10 @i44@:1-5 @i45@:CR:(+10) @p22@ @i28@ (free/occupied off hand):5/7 MC:20	@i43@:1-10 @i44@:1-5 @i45@:CR:(+10) @p22@ @i28@ (Nebenhand frei/belegt):5/7 Mag. Komplexität:20
+@i43@:1-10 @i44@:2-5 @i45@:(+15) CR:(+10) @i8@:(+2)@p14@ @i28@:10 MC:45	@i43@:1-10 @i44@:2-5 @i45@:(+15) CR:(+10) @i8@:(+2)@p14@ @i28@:10 Mag. Komplexität:45
+@i43@:1-10 @i44@:2-5 @i45@:(+20) CR:(+15) @i46@:15 @i28@:10 MC:20	@i43@:1-10 @i44@:2-5 @i45@:(+20) CR:(+15) @i46@:15 @i28@:10 Mag. Komplexität:20
+@i43@:1-10 @i44@:2-5 @i45@:(+30) @i46@:15(+50) CR:(+50) @i28@:10 MC:80	@i43@:1-10 @i44@:2-5 @i45@:(+30) @i46@:15(+50) CR:(+50) @i28@:10 Mag. Komplexität:80
+@i43@:1-10 @i44@:2-5 @i46@:15 @i28@:10	@i43@:1-10 @i44@:2-5 @i46@:15 @i28@:10
+@i43@:1-10 @i44@:2-5 @i47@:10-30 @i46@:20 @i28@:10 TC:55	@i43@:1-10 @i44@:2-5 @i47@:10-30 @i46@:20 @i28@:10 Tech. Komplexität:55
+@i43@:1-10 @i44@:2-5 @i48@:5-20 @i46@:20 @i28@:10 TC:85	@i43@:1-10 @i44@:2-5 @i48@:5-20 @i46@:20 @i28@:10 Tech. Komplexität:85
+@i43@:1-10(+1-10 vs Animals) @i44@:2-5 @i45@:+10 @i46@:15 @i28@:8 MC:15	@i43@:1-10(+1-10 gegen Tiere) @i44@:2-5 @i45@:+10 @i46@:15 @i28@:8 Mag. Komplexität:15
+@i43@:1-10(+1-10 vs Animals) @i44@:2-5 @i46@:15 @i28@:8 MC:15	@i43@:1-10(+1-10 gegen Tiere) @i44@:2-5 @i46@:15 @i28@:8 Mag. Komplexität:15
+@i43@:1-10(+1-10 vs animals) @i44@:2-5 @i45@:(+10) @i46@:15 @i28@:8 MC:15	@i43@:1-10(+1-10 gegen Tiere) @i44@:2-5 @i45@:(+10) @i46@:15 @i28@:8 Mag. Komplexität:15
+@i43@:1-10(+2) @i44@:2-5 @i46@:20 @i28@:11 MC:25	@i43@:1-10(+2) @i44@:2-5 @i46@:20 @i28@:11 Mag. Komplexität:25
+@i43@:1-10(+20) @i44@:1-3 @i46@:20 CR:(+50) @i28@ (free/occupied off hand):6/8	@i43@:1-10(+20) @i44@:1-3 @i46@:20 CR:(+50) @i28@ (Nebenhand frei/belegt):6/8
+@i43@:1-10(+20) @i44@:1-3 @i46@:20 CR:(+50) @i28@ (free/occupied off hand):6/8 MC:75	@i43@:1-10(+20) @i44@:1-3 @i46@:20 CR:(+50) @i28@ (Nebenhand frei/belegt):6/8 Mag. Komplexität:75
+@i43@:1-10(+4) @i44@:2-5 @i46@:20 @i28@:11 MC:50	@i43@:1-10(+4) @i44@:2-5 @i46@:20 @i28@:11 Mag. Komplexität:50
+@i43@:1-10(+5) @i44@:1-3 @i46@:20 @i28@ (free/occupied off hand):6/8 MC:40	@i43@:1-10(+5) @i44@:1-3 @i46@:20 @i28@ (Nebenhand frei/belegt):6/8 Mag. Komplexität:40
+@i43@:1-10(+6) @i44@:2-5 @i46@:20 @i28@:11 MC:75	@i43@:1-10(+6) @i44@:2-5 @i46@:20 @i28@:11 Mag. Komplexität:75
+@i43@:1-10(+7) @i44@:1-3 @i46@:20 @i28@ (free/occupied off hand):6/8 MC:50	@i43@:1-10(+7) @i44@:1-3 @i46@:20 @i28@ (Nebenhand frei/belegt):6/8 Mag. Komplexität:50
+@i43@:1-10(+8) @i44@:2-5 @i46@:20 @i28@:11 MC:100	@i43@:1-10(+8) @i44@:2-5 @i46@:20 @i28@:11 Mag. Komplexität:100
+@i43@:1-12 @i44@:1-9 @i28@ (free/occupied off hand):8/10	@i43@:1-12 @i44@:1-9 @i28@ (Nebenhand frei/belegt):8/10
+@i43@:1-12 @i44@:1-9 @i28@ (free/occupied off hand):8/10 [Chop]	@i43@:1-12 @i44@:1-9 @i28@ (Nebenhand frei/belegt):8/10 [Hieb]
+@i43@:1-12 @i44@:1-9 @i47@:20-40 @i28@ (free/occupied off hand):8/10 TC:25 [Chop]	@i43@:1-12 @i44@:1-9 @i47@:20-40 @i28@ (Nebenhand frei/belegt):8/10 Tech. Komplexität:25 [Hieb]
+@i43@:1-12 @i44@:1-9 @i48@:30-50 @i28@ (free/occupied off hand):8/10 TC:75 [Chop]	@i43@:1-12 @i44@:1-9 @i48@:30-50 @i28@ (Nebenhand frei/belegt):8/10 Tech. Komplexität:75 [Hieb]
+@i43@:1-12 @i44@:1-9 @s0@:(+1) @s2@:(+1) @i28@ (free/occupied off hand):8/10 MC:15 [Chop]	@i43@:1-12 @i44@:1-9 @s0@:(+1) @s2@:(+1) @i28@ (Nebenhand frei/belegt):8/10 Mag. Komplexität:15 [Hieb]
+@i43@:1-12 @i44@:3-9 (5% Chance of Fear) @i46@:20 @i28@:10 MC:20	@i43@:1-12 @i44@:3-9 (5% Chance auf Furcht) @i46@:20 @i28@:10 Mag. Komplexität:20
+@i43@:1-12 @i44@:3-9 @i46@:25 @i28@:12 [Crafting]	@i43@:1-12 @i44@:3-9 @i46@:25 @i28@:12 [Herstellung]
+@i43@:1-12(+10 Undead) @i44@:1-9 @i28@ (free/occupied off hand):8/10 [Offering][Chop] MC:20	@i43@:1-12(+10 Untote) @i44@:1-9 @i28@ (Nebenhand frei/belegt):8/10 [Opfergabe][Hieb] Mag. Komplexität:20
+@i43@:1-12(+10) @i44@:1-9(+3) Mana:4 @i28@ (free/occupied off hand):10/12[Chop] MC:50	@i43@:1-12(+10) @i44@:1-9(+3) Mana:4 @i28@ (Nebenhand frei/belegt):10/12[Hieb] Mag. Komplexität:50
+@i43@:1-12(+35) @i44@:1-10(+29) @i8@:(-3) ROH-@p77@ enemy @i28@ (free/occupied off hand):8/10 MC:70 [Chop]	@i43@:1-12(+35) @i44@:1-10(+29) @i8@:(-3) Bei Treffer-@p77@ Gegner @i28@ (Nebenhand frei/belegt):8/10 Mag. Komplexität:70 [Hieb]
+@i43@:1-12(+5) @i44@:1-9(+1) @i28@ (free/occupied off hand):9/11 MC:25 [Chop]	@i43@:1-12(+5) @i44@:1-9(+1) @i28@ (Nebenhand frei/belegt):9/11 Mag. Komplexität:25 [Hieb]
+@i43@:1-13(+15) @i44@:1-9(+6) CR:(+3) Mana:8 @i28@ (free/occupied off hand):11/13[Chop] MC:75	@i43@:1-13(+15) @i44@:1-9(+6) CR:(+3) Mana:8 @i28@ (Nebenhand frei/belegt):11/13[Hieb] Mag. Komplexität:75
+@i43@:1-14 @i44@:1-8 @i28@ (free/occupied off hand):14/18	@i43@:1-14 @i44@:1-8 @i28@ (Nebenhand frei/belegt):14/18
+@i43@:1-15 @i44@:1-10 @i46@:15 @i28@:8 TC:70 [Crafting]	@i43@:1-15 @i44@:1-10 @i46@:15 @i28@:8 Tech. Komplexität:70 [Herstellung]
+@i43@:1-15 @i44@:1-3 @i46@:15 @i28@:8 TC:55	@i43@:1-15 @i44@:1-3 @i46@:15 @i28@:8 Tech. Komplexität:55
+@i43@:1-15 @i44@:1-3 @i46@:15 @i28@:8 TC:60	@i43@:1-15 @i44@:1-3 @i46@:15 @i28@:8 Tech. Komplexität:60
+@i43@:1-15 @i44@:1-3 @i48@:1-20 @i46@:15 @i28@:8 TC:95	@i43@:1-15 @i44@:1-3 @i48@:1-20 @i46@:15 @i28@:8 Tech. Komplexität:95
+@i43@:1-15 @i44@:1-3 @i49@:10-10 @i46@:15 @i28@:8 TC:48 [Crafting]	@i43@:1-15 @i44@:1-3 @i49@:10-10 @i46@:15 @i28@:8 Tech. Komplexität:48 [Herstellung]
+@i43@:1-15 @i44@:1-3 Acid damage to items:10 @i46@:15 TC:48 @i28@:8	@i43@:1-15 @i44@:1-3 Säureschaden an Gegenständen:10 @i46@:15 Tech. Komplexität:48 @i28@:8
+@i43@:1-15 @i44@:10+CurrentFT @i46@:15 TC:100 @i28@:8	@i43@:1-15 @i44@:10+aktuelle Energie @i46@:15 Tech. Komplexität:100 @i28@:8
+@i43@:1-15(+10) @i44@:2-9(+10) ROH-Self-@s1@:@s0@:@s2@:(+3/-4) @i28@:5 MC:75	@i43@:1-15(+10) @i44@:2-9(+10) Bei Treffer-Träger-@s1@:@s0@:@s2@:(+3/-4) @i28@:5 Mag. Komplexität:75
+@i43@:1-16 @i44@:3-11 @i28@ (free/occupied off hand):4/6 TC:20 [Crafting][Chop]	@i43@:1-16 @i44@:3-11 @i28@ (Nebenhand frei/belegt):4/6 Tech. Komplexität:20 [Herstellung][Hieb]
+@i43@:1-2 @i28@ (free/occupied off hand):3/3	@i43@:1-2 @i28@ (Nebenhand frei/belegt):3/3
+@i43@:1-2 @i28@ (free/occupied off hand):3/3 TC:1 [Crafting: @t5@]	@i43@:1-2 @i28@ (Nebenhand frei/belegt):3/3 Tech. Komplexität:1 [Herstellung: @t5@]
+@i43@:1-2 @i44@:1-3 @i28@ (free/occupied off hand):10/12 [Crafting]	@i43@:1-2 @i44@:1-3 @i28@ (Nebenhand frei/belegt):10/12 [Herstellung]
+@i43@:1-2 @i44@:1-9 @i49@:20-30 @i28@ (free/occupied off hand):8/10 TC:60 [Chop]	@i43@:1-2 @i44@:1-9 @i49@:20-30 @i28@ (Nebenhand frei/belegt):8/10 Tech. Komplexität:60 [Hieb]
+@i43@:1-20 @i28@ (free/occupied off hand):8/10	@i43@:1-20 @i28@ (Nebenhand frei/belegt):8/10
+@i43@:1-20 @i44@:1-10 @i28@ (free/occupied off hand):14/18	@i43@:1-20 @i44@:1-10 @i28@ (Nebenhand frei/belegt):14/18
+@i43@:1-3 @i28@ (free/occupied off hand):3/3 [Offering]	@i43@:1-3 @i28@ (Nebenhand frei/belegt):3/3 [Opfergabe]
+@i43@:1-3 @i44@:1-4 @i28@ (free/occupied off hand):8/10	@i43@:1-3 @i44@:1-4 @i28@ (Nebenhand frei/belegt):8/10
+@i43@:1-30 @i44@:1-5 @i46@:15 @i28@:10 TC:100	@i43@:1-30 @i44@:1-5 @i46@:15 @i28@:10 Tech. Komplexität:100
+@i43@:1-4 @i43@:1-2 @i46@:15 @i28@ (free/occupied off hand):3/3	@i43@:1-4 @i43@:1-2 @i46@:15 @i28@ (Nebenhand frei/belegt):3/3
+@i43@:1-4 @i44@:1-2 @i28@ (free/occupied off hand):3/3	@i43@:1-4 @i44@:1-2 @i28@ (Nebenhand frei/belegt):3/3
+@i43@:1-4 @i44@:1-2 @i28@ (free/occupied off hand):3/3 [Quest]	@i43@:1-4 @i44@:1-2 @i28@ (Nebenhand frei/belegt):3/3 [Auftrag]
+@i43@:1-4 @i44@:1-2 @i28@ (free/occupied off hand):6/8	@i43@:1-4 @i44@:1-2 @i28@ (Nebenhand frei/belegt):6/8
+@i43@:1-4 @i44@:1-2 @i45@(+20) CR:(+10) @i28@ (free/occupied off hand):3/3	@i43@:1-4 @i44@:1-2 @i45@(+20) CR:(+10) @i28@ (Nebenhand frei/belegt):3/3
+@i43@:1-4 @i44@:1-2 @i45@:(+10) @p33@ @i28@ (free/occupied off hand):3/3 MC:25	@i43@:1-4 @i44@:1-2 @i45@:(+10) @p33@ @i28@ (Nebenhand frei/belegt):3/3 Mag. Komplexität:25
+@i43@:1-4 @i44@:1-2 @i45@:(+15) @i46@:(+1) CR:(+10) @i28@ (free/occupied off hand):3/3 MC:20	@i43@:1-4 @i44@:1-2 @i45@:(+15) @i46@:(+1) CR:(+10) @i28@ (Nebenhand frei/belegt):3/3 Mag. Komplexität:20
+@i43@:1-4 @i44@:1-2 @i45@:(+15) @i8@:(+2) @i28@ (free/occupied off hand):3/3 MC:10	@i43@:1-4 @i44@:1-2 @i45@:(+15) @i8@:(+2) @i28@ (Nebenhand frei/belegt):3/3 Mag. Komplexität:10
+@i43@:1-4 @i44@:1-2 @i45@:+10 @i28@ (free/occupied off hand):2/2	@i43@:1-4 @i44@:1-2 @i45@:+10 @i28@ (Nebenhand frei/belegt):2/2
+@i43@:1-4 @i44@:1-2 @i45@:+15 @i28@ (free/occupied off hand):2/2	@i43@:1-4 @i44@:1-2 @i45@:+15 @i28@ (Nebenhand frei/belegt):2/2
+@i43@:1-4 @i44@:1-2 @i45@:+15 CR:+10 @i28@ (free/occupied off hand):3/3 [Quest]	@i43@:1-4 @i44@:1-2 @i45@:+15 CR:+10 @i28@ (Nebenhand frei/belegt):3/3 [Auftrag]
+@i43@:1-4 @i44@:1-2 @i8@:(+4) @i28@ (free/occupied off hand):3/3 MC:10	@i43@:1-4 @i44@:1-2 @i8@:(+4) @i28@ (Nebenhand frei/belegt):3/3 Mag. Komplexität:10
+@i43@:1-4 @i44@:1-2 Crit Fail:(+20) @i28@ (free/occupied off hand):3/3 MC:20	@i43@:1-4 @i44@:1-2 Krit. Fehlschlag:(+20) @i28@ (Nebenhand frei/belegt):3/3 Mag. Komplexität:20
+@i43@:1-4 @i44@:1-2 Crit Fail:(+20) @i8@:(+4) @i28@ (free/occupied off hand):3/3 MC:10	@i43@:1-4 @i44@:1-2 Krit. Fehlschlag:(+20) @i8@:(+4) @i28@ (Nebenhand frei/belegt):3/3 Mag. Komplexität:10
+@i43@:1-4 @i44@:1-2 Mana:10 @i28@ (free/occupied off hand):2/2 MC:10	@i43@:1-4 @i44@:1-2 Mana:10 @i28@ (Nebenhand frei/belegt):2/2 Mag. Komplexität:10
+@i43@:1-4 @i44@:1-4 @i28@ (free/occupied off hand):8/10	@i43@:1-4 @i44@:1-4 @i28@ (Nebenhand frei/belegt):8/10
+@i43@:1-4 @i44@:1-8 @i28@ (free/occupied off hand):8/10	@i43@:1-4 @i44@:1-8 @i28@ (Nebenhand frei/belegt):8/10
+@i43@:1-4 @i44@:1-8 @i48@:1-20 @i49@:5-5 @i46@:10 @i28@ (free/occupied off hand):5/7 TC:60	@i43@:1-4 @i44@:1-8 @i48@:1-20 @i49@:5-5 @i46@:10 @i28@ (Nebenhand frei/belegt):5/7 Tech. Komplexität:60
+@i43@:1-4 @i44@:2-9 @i28@:5 [Crafting]	@i43@:1-4 @i44@:2-9 @i28@:5 [Herstellung]
+@i43@:1-4 @i44@:2-9 @i45@:(+10) @i46@(+1) @p9@ @i28@:5 MC:40	@i43@:1-4 @i44@:2-9 @i45@:(+10) @i46@(+1) @p9@ @i28@:5 Mag. Komplexität:40
+@i43@:1-4 @i44@:2-9 @i45@:(+25) @i8@:(+25) CR:(+20) @i28@:5 MC:26	@i43@:1-4 @i44@:2-9 @i45@:(+25) @i8@:(+25) CR:(+20) @i28@:5 Mag. Komplexität:26
+@i43@:1-4 @i44@:2-9 @i45@:10 @i46@:2 @p9@ @i28@:5 MC:30	@i43@:1-4 @i44@:2-9 @i45@:10 @i46@:2 @p9@ @i28@:5 Mag. Komplexität:30
+@i43@:1-4 @i48@:15-30 @i46@:3 @i28@:15 TC:80	@i43@:1-4 @i48@:15-30 @i46@:3 @i28@:15 Tech. Komplexität:80
+@i43@:1-4 @i49@:10-40 @i46@:15 Requires Charge TC:55[Crafting] @i28@:8	@i43@:1-4 @i49@:10-40 @i46@:15 Benötigt Ladung Tech. Komplexität:55[Herstellung] @i28@:8
+@i43@:1-4 @i49@:10-80 @i46@:15 Requires Charges @i28@:11 TC:100	@i43@:1-4 @i49@:10-80 @i46@:15 Benötigt Ladungen @i28@:11 Tech. Komplexität:100
+@i43@:1-4(+2) @i44@:1-2 @s12@(-95%) maxFT(-50%) MC:40 @i28@ (free/occupied off hand):3/3	@i43@:1-4(+2) @i44@:1-2 @s12@(-95%) max. Energie(-50%) Mag. Komplexität:40 @i28@ (Nebenhand frei/belegt):3/3
+@i43@:1-4(+3) @i44@:1-2 @i28@ (free/occupied off hand):3/3 MC:25	@i43@:1-4(+3) @i44@:1-2 @i28@ (Nebenhand frei/belegt):3/3 Mag. Komplexität:25
+@i43@:1-4(+6) @i44@:1-2(+1) Mana:5 @i28@ (free/occupied off hand):3/3 MC:50	@i43@:1-4(+6) @i44@:1-2(+1) Mana:5 @i28@ (Nebenhand frei/belegt):3/3 Mag. Komplexität:50
+@i43@:1-4(+9) @i44@:1-2(+2) Mana:10 @i28@ (free/occupied off hand):3/3 MC:75	@i43@:1-4(+9) @i44@:1-2(+2) Mana:10 @i28@ (Nebenhand frei/belegt):3/3 Mag. Komplexität:75
+@i43@:1-5 @i44@:1-2 @i45@:-10 @i46@:8 @i28@ (free/occupied off hand):5/7 TC:20	@i43@:1-5 @i44@:1-2 @i45@:-10 @i46@:8 @i28@ (Nebenhand frei/belegt):5/7 Tech. Komplexität:20
+@i43@:1-5 @i44@:1-3 @s2@:@s6@:(-6) @i46@:15 ROH-@i44@:10-30 @i28@:10 MC:50	@i43@:1-5 @i44@:1-3 @s2@:@s6@:(-6) @i46@:15 Bei Treffer-@i44@:10-30 @i28@:10 Mag. Komplexität:50
+@i43@:1-5 @i44@:1-8 @i28@ (free/occupied off hand):8/10	@i43@:1-5 @i44@:1-8 @i28@ (Nebenhand frei/belegt):8/10
+@i43@:1-5 @i45@:-10 @i46@:5 @i28@ (free/occupied off hand):3/5 TC:5	@i43@:1-5 @i45@:-10 @i46@:5 @i28@ (Nebenhand frei/belegt):3/5 Tech. Komplexität:5
+@i43@:1-5 @i49@:5-30 can of lightning	@i43@:1-5 @i49@:5-30 Blitz in der Dose
+@i43@:1-5(+10) @s1@:(-4) Self-@i44@:5-10, ROH-@p48@ @i44@:1-2(+10) @i28@ (free/occupied off hand):11/13 MC:80	@i43@:1-5(+10) @s1@:(-4) Träger-@i44@:5-10, Bei Treffer-@p48@ @i44@:1-2(+10) @i28@ (Nebenhand frei/belegt):11/13 Mag. Komplexität:80
+@i43@:1-5(+4) @i44@:1-9(+2) CR:(+1) Mana:8 @i28@ (free/occupied off hand):8/10 MC:25	@i43@:1-5(+4) @i44@:1-9(+2) CR:(+1) Mana:8 @i28@ (Nebenhand frei/belegt):8/10 Mag. Komplexität:25
+@i43@:1-6 @i44@:1-2 @k4@(+8/20) Self-@i43@:@i47@:(1-10) @i28@ (free/occupied off hand):3/3 MC:50	@i43@:1-6 @i44@:1-2 @k4@(+8/20) Träger-@i43@:@i47@:(1-10) @i28@ (Nebenhand frei/belegt):3/3 Mag. Komplexität:50
+@i43@:1-6 @i44@:1-3 @i28@ (free/occupied off hand):3/5	@i43@:1-6 @i44@:1-3 @i28@ (Nebenhand frei/belegt):3/5
+@i43@:1-6 @i44@:1-3 @i45@:-5 @i46@:8 @i28@ (free/occupied off hand):3/5 TC:5	@i43@:1-6 @i44@:1-3 @i45@:-5 @i46@:8 @i28@ (Nebenhand frei/belegt):3/5 Tech. Komplexität:5
+@i43@:1-6 @i44@:1-3 @i49@:1-10 Requires Charges TC:90 [Crafting] @i28@:5	@i43@:1-6 @i44@:1-3 @i49@:1-10 Benötigt Ladungen Tech. Komplexität:90 [Herstellung] @i28@:5
+@i43@:1-6 @i46@:20 @i28@ (free/occupied off hand):6/8	@i43@:1-6 @i46@:20 @i28@ (Nebenhand frei/belegt):6/8
+@i43@:1-6(+12) @i44@:1-2(+4) Mana:20 @i28@ (free/occupied off hand):3/3 MC:100	@i43@:1-6(+12) @i44@:1-2(+4) Mana:20 @i28@ (Nebenhand frei/belegt):3/3 Mag. Komplexität:100
+@i43@:1-7 @i44@:1-10 @i28@ (free/occupied off hand):6/8	@i43@:1-7 @i44@:1-10 @i28@ (Nebenhand frei/belegt):6/8
+@i43@:1-7 @i44@:1-10 @i45@:+10 @i28@ (free/occupied off hand):8/10	@i43@:1-7 @i44@:1-10 @i45@:+10 @i28@ (Nebenhand frei/belegt):8/10
+@i43@:1-7 @i44@:1-10 @i45@:+20 @i28@ (free/occupied off hand):7/9 TC:10	@i43@:1-7 @i44@:1-10 @i45@:+20 @i28@ (Nebenhand frei/belegt):7/9 Tech. Komplexität:10
+@i43@:1-8 @i44@:1-10 @i48@:5-10 @i28@ (free/occupied off hand):8/10 MC:20	@i43@:1-8 @i44@:1-10 @i48@:5-10 @i28@ (Nebenhand frei/belegt):8/10 Mag. Komplexität:20
+@i43@:1-8 @i44@:1-10 Crit Rate:(+10) @i28@ (free/occupied off hand):8/10 MC:10	@i43@:1-8 @i44@:1-10 Krit. Trefferchance:(+10) @i28@ (Nebenhand frei/belegt):8/10 Mag. Komplexität:10
+@i43@:1-8 @i44@:1-10(+15) @i46@:20 ROH-@p78@ on self or enemy @i28@ (free/occupied off hand):9/11 MC:80	@i43@:1-8 @i44@:1-10(+15) @i46@:20 Bei Treffer-@p78@ auf Träger oder Gegner @i28@ (Nebenhand frei/belegt):9/11 Mag. Komplexität:80
+@i43@:1-8 @i44@:1-2 @i45@:+10 @i46@:20 @i28@ (free/occupied off hand):6/8	@i43@:1-8 @i44@:1-2 @i45@:+10 @i46@:20 @i28@ (Nebenhand frei/belegt):6/8
+@i43@:1-8 @i44@:1-2 @i46@:20 @i28@ (free/occupied off hand):6/8	@i43@:1-8 @i44@:1-2 @i46@:20 @i28@ (Nebenhand frei/belegt):6/8
+@i43@:1-8 @i44@:1-3 @i45@:+10 @i46@:10 @p62@, @p64@ MC:75	@i43@:1-8 @i44@:1-3 @i45@:+10 @i46@:10 @p62@, @p64@ Mag. Komplexität:75
+@i43@:1-8 @i44@:1-3 @i46@:10 @i28@:5	@i43@:1-8 @i44@:1-3 @i46@:10 @i28@:5
+@i43@:1-8 @i44@:1-4 @i28@ (free/occupied off hand):3/5	@i43@:1-8 @i44@:1-4 @i28@ (Nebenhand frei/belegt):3/5
+@i43@:1-8 @i44@:1-4 @i28@ (free/occupied off hand):6/8	@i43@:1-8 @i44@:1-4 @i28@ (Nebenhand frei/belegt):6/8
+@i43@:1-8 @i44@:1-4 @i28@ (free/occupied off hand):8/10 [Chop]	@i43@:1-8 @i44@:1-4 @i28@ (Nebenhand frei/belegt):8/10 [Hieb]
+@i43@:1-8 @i44@:1-4 @i45@:(+5) @i8@:(+2) @i28@ (free/occupied off hand):2/4	@i43@:1-8 @i44@:1-4 @i45@:(+5) @i8@:(+2) @i28@ (Nebenhand frei/belegt):2/4
+@i43@:1-8 @i44@:1-4 @i47@:10-35 @i28@ (free/occupied off hand):6/8 TC:30	@i43@:1-8 @i44@:1-4 @i47@:10-35 @i28@ (Nebenhand frei/belegt):6/8 Tech. Komplexität:30
+@i43@:1-8 @i44@:1-4 @i50@:(+30) @i28@ (free/occupied off hand):5/7 MC:15	@i43@:1-8 @i44@:1-4 @i50@:(+30) @i28@ (Nebenhand frei/belegt):5/7 Mag. Komplexität:15
+@i43@:1-8 @i44@:3-12 @i28@:5	@i43@:1-8 @i44@:3-12 @i28@:5
+@i43@:1-8 @i44@:3-12 @p62@ @i28@:5 MC:20	@i43@:1-8 @i44@:3-12 @p62@ @i28@:5 Mag. Komplexität:20
+@i43@:1-8 @i44@:3-12 @p62@, @p50@, @p54@ @i28@:5 MC:60	@i43@:1-8 @i44@:3-12 @p62@, @p50@, @p54@ @i28@:5 Mag. Komplexität:60
+@i43@:1-8 @i44@:3-12 @s0@:@s2@:(+1) @s12@:(+50%) @p62@ @i28@:5 MC:40	@i43@:1-8 @i44@:3-12 @s0@:@s2@:(+1) @s12@:(+50%) @p62@ @i28@:5 Mag. Komplexität:40
+@i43@:1-8 @i44@:3-12 @s1@:@s5@:(+2) @p4@, @p9@, @p6@ @i28@:5 MC:100	@i43@:1-8 @i44@:3-12 @s1@:@s5@:(+2) @p4@, @p9@, @p6@ @i28@:5 Mag. Komplexität:100
+@i43@:1-8 @i44@:3-12 Mana:50 @p65@, @p42@ @i28@:5 MC:60	@i43@:1-8 @i44@:3-12 Mana:50 @p65@, @p42@ @i28@:5 Mag. Komplexität:60
+@i43@:1-8 @i44@:3-12(+12) Mana:40 @i28@:5 MC:50	@i43@:1-8 @i44@:3-12(+12) Mana:40 @i28@:5 Mag. Komplexität:50
+@i43@:1-8 @i44@:3-12(+18) Mana:60 @i28@:5 MC:75	@i43@:1-8 @i44@:3-12(+18) Mana:60 @i28@:5 Mag. Komplexität:75
+@i43@:1-8 @i44@:3-12(+24) Mana:80 @i28@:5 MC:100	@i43@:1-8 @i44@:3-12(+24) Mana:80 @i28@:5 Mag. Komplexität:100
+@i43@:1-8 @i44@:3-12(+6) Mana:20 @i28@:5 MC:25	@i43@:1-8 @i44@:3-12(+6) Mana:20 @i28@:5 Mag. Komplexität:25
+@i43@:1-8 @i53@:1-4 @i45@:+15 @i28@ (free/occupied off hand):5/7	@i43@:1-8 @i53@:1-4 @i45@:+15 @i28@ (Nebenhand frei/belegt):5/7
+@i43@:1-8 ROH-@p36@, @p37@ or Spawn 3 Hostile Zombies @i44@:1-10 @i28@ (free/occupied off hand):10/12 Mana:16 CR(+2) MC:50	@i43@:1-8 Bei Treffer-@p36@, @p37@ oder 3 feindliche Zombies rufen @i44@:1-10 @i28@ (Nebenhand frei/belegt):10/12 Mana:16 CR(+2) Mag. Komplexität:50
+@i43@:1-8(+12) @i44@:1-4 Crit Effect:(+50) Crit Fail:(+20) @i28@ (free/occupied off hand):4/6 MC:75	@i43@:1-8(+12) @i44@:1-4 Krit. Wirkung:(+50) Krit. Fehlschlag:(+20) @i28@ (Nebenhand frei/belegt):4/6 Mag. Komplexität:75
+@i43@:1-8(+12) @i44@:1-4(+4) Mana:8 @i28@ (free/occupied off hand):8/10 MC:75	@i43@:1-8(+12) @i44@:1-4(+4) Mana:8 @i28@ (Nebenhand frei/belegt):8/10 Mag. Komplexität:75
+@i43@:1-8(+15) Aids enemy:ROH-Heal 45-65FT & @p62@ @i44@:1-5(+10) @i28@ (free/occupied off hand):8/10 MC:75	@i43@:1-8(+15) Hilft dem Gegner:Bei Treffer-Heilt 45-65 Energie & @p62@ @i44@:1-5(+10) @i28@ (Nebenhand frei/belegt):8/10 Mag. Komplexität:75
+@i43@:1-8(+16) @i44@:1-4(+8) Mana:16 @i28@ (free/occupied off hand):9/11 MC:100	@i43@:1-8(+16) @i44@:1-4(+8) Mana:16 @i28@ (Nebenhand frei/belegt):9/11 Mag. Komplexität:100
+@i43@:1-8(+3) @i44@:1-4 @i28@ (free/occupied off hand):5/7 MC:10	@i43@:1-8(+3) @i44@:1-4 @i28@ (Nebenhand frei/belegt):5/7 Mag. Komplexität:10
+@i43@:1-8(+4) @i44@:1-4 @i28@ (free/occupied off hand):6/8 MC:25	@i43@:1-8(+4) @i44@:1-4 @i28@ (Nebenhand frei/belegt):6/8 Mag. Komplexität:25
+@i43@:1-8(+4) @i44@:1-4 @p53@ @i28@ (free/occupied off hand):6/8 MC:40	@i43@:1-8(+4) @i44@:1-4 @p53@ @i28@ (Nebenhand frei/belegt):6/8 Mag. Komplexität:40
+@i43@:1-8(+8) @i44@:1-4(+2) Mana:4 @i28@ (free/occupied off hand):7/9 MC:50	@i43@:1-8(+8) @i44@:1-4(+2) Mana:4 @i28@ (Nebenhand frei/belegt):7/9 Mag. Komplexität:50
+@i43@:1-9(+12) @i44@:1-12(+8) CR:(+3) Mana:24 @i28@ (free/occupied off hand):10/12 MC:75	@i43@:1-9(+12) @i44@:1-12(+8) CR:(+3) Mana:24 @i28@ (Nebenhand frei/belegt):10/12 Mag. Komplexität:75
+@i43@:10-15 @i28@ (free/occupied off hand):6/8	@i43@:10-15 @i28@ (Nebenhand frei/belegt):6/8
+@i43@:10-25 @i44@:6-15 @i28@ (free/occupied off hand):14/18	@i43@:10-25 @i44@:6-15 @i28@ (Nebenhand frei/belegt):14/18
+@i43@:10-25(10) @i45@:10(21) CR:(30) @i8@:(20) @i28@ (free/occupied off hand):5/7(+5) @i44@:1-4 MC:40	@i43@:10-25(10) @i45@:10(21) CR:(30) @i8@:(20) @i28@ (Nebenhand frei/belegt):5/7(+5) @i44@:1-4 Mag. Komplexität:40
+@i43@:10-30 @i44@:1-15 @i45@:20 @i46@:25 @i28@:8 TC:70 [Crafting]	@i43@:10-30 @i44@:1-15 @i45@:20 @i46@:25 @i28@:8 Tech. Komplexität:70 [Herstellung]
+@i43@:10-30 @i44@:2-6 @i46@:20 @i28@ (free/occupied off hand):6/8 TC:40 [Crafting]	@i43@:10-30 @i44@:2-6 @i46@:20 @i28@ (Nebenhand frei/belegt):6/8 Tech. Komplexität:40 [Herstellung]
+@i43@:10-30 @i44@:5-20 @i46@:15 Bypasses @i51@ @i28@:11 TC:30	@i43@:10-30 @i44@:5-20 @i46@:15 Umgeht @i51@ @i28@:11 Tech. Komplexität:30
+@i43@:10-40 @i44@:1-10 @i46@:15 @i28@:12 TC:100	@i43@:10-40 @i44@:1-10 @i46@:15 @i28@:12 Tech. Komplexität:100
+@i43@:100-200 @i48@:5-20 Explodes after 10 sec. [Untraceable]	@i43@:100-200 @i48@:5-20 Explodiert nach 10 Sek. [Nicht zurückzuverfolgen]
+@i43@:100-200 @i48@:5-20 Fuse 11 sec. [Crafting]	@i43@:100-200 @i48@:5-20 Zündschnur 11 Sek. [Herstellung]
+@i43@:100-200 @i48@:5-20 Throw & use detonator[Untraceable]	@i43@:100-200 @i48@:5-20 Werfen und Zünder betätigen[Nicht zurückzuverfolgen]
+@i43@:15-25 @i44@:5-15 @i28@ (free/occupied off hand):14/18 MC:25	@i43@:15-25 @i44@:5-15 @i28@ (Nebenhand frei/belegt):14/18 Mag. Komplexität:25
+@i43@:15-35 @i44@:1-8 @i48@:1-5 @i45@:+5 @i28@ (free/occupied off hand):8/10 TC:80	@i43@:15-35 @i44@:1-8 @i48@:1-5 @i45@:+5 @i28@ (Nebenhand frei/belegt):8/10 Tech. Komplexität:80
+@i43@:2-10 @i44@:1-10 @i28@ (free/occupied off hand):8/10	@i43@:2-10 @i44@:1-10 @i28@ (Nebenhand frei/belegt):8/10
+@i43@:2-10 @i44@:1-5 @i28@ (free/occupied off hand):6/8	@i43@:2-10 @i44@:1-5 @i28@ (Nebenhand frei/belegt):6/8
+@i43@:2-10 @i44@:1-5 @i45@:+10 @i46@:20 @i28@:9 TC:35	@i43@:2-10 @i44@:1-5 @i45@:+10 @i46@:20 @i28@:9 Tech. Komplexität:35
+@i43@:2-10 @i44@:1-5 @i46@:15 @i28@:9 TC:30	@i43@:2-10 @i44@:1-5 @i46@:15 @i28@:9 Tech. Komplexität:30
+@i43@:2-12 @i44@:1-6 @i28@ (free/occupied off hand):3/3 TC:33	@i43@:2-12 @i44@:1-6 @i28@ (Nebenhand frei/belegt):3/3 Tech. Komplexität:33
+@i43@:2-14 @i44@:1-10 @i46@:15 @i28@:8 TC:25 [Crafting]	@i43@:2-14 @i44@:1-10 @i46@:15 @i28@:8 Tech. Komplexität:25 [Herstellung]
+@i43@:2-18 @i44@:2-10 @i28@ (free/occupied off hand):14/18	@i43@:2-18 @i44@:2-10 @i28@ (Nebenhand frei/belegt):14/18
+@i43@:2-5 @i44@:2-9 @i28@ (free/occupied off hand):6/8	@i43@:2-5 @i44@:2-9 @i28@ (Nebenhand frei/belegt):6/8
+@i43@:2-5(+8) @i44@:2-9(+4) CR:(+2) Mana:16 @i28@ (free/occupied off hand):9/11 MC:50	@i43@:2-5(+8) @i44@:2-9(+4) CR:(+2) Mana:16 @i28@ (Nebenhand frei/belegt):9/11 Mag. Komplexität:50
+@i43@:2-6 @i28@ (free/occupied off hand):3/3	@i43@:2-6 @i28@ (Nebenhand frei/belegt):3/3
+@i43@:2-6 @i44@:1-3 @i28@ (free/occupied off hand):3/3 TC:15	@i43@:2-6 @i44@:1-3 @i28@ (Nebenhand frei/belegt):3/3 Tech. Komplexität:15
+@i43@:2-6 @i44@:1-3 @i28@ (free/occupied off hand):3/3 [Crafting]	@i43@:2-6 @i44@:1-3 @i28@ (Nebenhand frei/belegt):3/3 [Herstellung]
+@i43@:2-6 @i44@:1-3 @i28@ (free/occupied off hand):3/3 [Quest]	@i43@:2-6 @i44@:1-3 @i28@ (Nebenhand frei/belegt):3/3 [Auftrag]
+@i43@:2-6 @i44@:1-4 @i45@:+5 @i46@:15 @i28@ (free/occupied off hand):5/7 TC:20	@i43@:2-6 @i44@:1-4 @i45@:+5 @i46@:15 @i28@ (Nebenhand frei/belegt):5/7 Tech. Komplexität:20
+@i43@:2-9 @i44@:2-5 @i28@ (free/occupied off hand):6/8	@i43@:2-9 @i44@:2-5 @i28@ (Nebenhand frei/belegt):6/8
+@i43@:2-9 @i44@:2-5 @i28@ (free/occupied off hand):6/8 [Quest]	@i43@:2-9 @i44@:2-5 @i28@ (Nebenhand frei/belegt):6/8 [Auftrag]
+@i43@:2-9 @i44@:2-5 @i45@:+3 @i28@ (free/occupied off hand):5/7	@i43@:2-9 @i44@:2-5 @i45@:+3 @i28@ (Nebenhand frei/belegt):5/7
+@i43@:2-9 @i44@:2-5 @i46@:10 @i28@ (free/occupied off hand):5/7 TC:20	@i43@:2-9 @i44@:2-5 @i46@:10 @i28@ (Nebenhand frei/belegt):5/7 Tech. Komplexität:20
+@i43@:2-9 @i44@:2-5 @i46@:10 @i28@ (free/occupied off hand):5/7 TC:40 [Crafting]	@i43@:2-9 @i44@:2-5 @i46@:10 @i28@ (Nebenhand frei/belegt):5/7 Tech. Komplexität:40 [Herstellung]
+@i43@:2-9 @i44@:2-5 @i46@:8 @i28@ (free/occupied off hand):5/7 TC:30	@i43@:2-9 @i44@:2-5 @i46@:8 @i28@ (Nebenhand frei/belegt):5/7 Tech. Komplexität:30
+@i43@:2-9 @i44@:2-5 @i46@:9 Silent @i28@ (free/occupied off hand):5/7 TC:30	@i43@:2-9 @i44@:2-5 @i46@:9 Lautlos @i28@ (Nebenhand frei/belegt):5/7 Tech. Komplexität:30
+@i43@:2-9 @i44@:2-5 @i8@:(-6) @i28@ (free/occupied off hand):6/8 MC:10	@i43@:2-9 @i44@:2-5 @i8@:(-6) @i28@ (Nebenhand frei/belegt):6/8 Mag. Komplexität:10
+@i43@:2-9 @i44@:3-9 @i28@ (free/occupied off hand):6/8	@i43@:2-9 @i44@:3-9 @i28@ (Nebenhand frei/belegt):6/8
+@i43@:20-40 @i44@:1-10 @i49@:10-10 @i46@:15 @i28@ (free/occupied off hand):5/7 TC:85	@i43@:20-40 @i44@:1-10 @i49@:10-10 @i46@:15 @i28@ (Nebenhand frei/belegt):5/7 Tech. Komplexität:85
+@i43@:20-40 @i46@:8 @i28@ (free/occupied off hand):6/8	@i43@:20-40 @i46@:8 @i28@ (Nebenhand frei/belegt):6/8
+@i43@:20-50 @i44@:1-15 @i46@:15 @i28@:12 TC:80 [Crafting]	@i43@:20-50 @i44@:1-15 @i46@:15 @i28@:12 Tech. Komplexität:80 [Herstellung]
+@i43@:25-50 @i44@:10-20 Knockback	@i43@:25-50 @i44@:10-20 Rückstoß
+@i43@:3-12 @i44@:1-3 @i28@ (free/occupied off hand):4/6	@i43@:3-12 @i44@:1-3 @i28@ (Nebenhand frei/belegt):4/6
+@i43@:3-12 @i44@:3-9 @i28@ (free/occupied off hand):6/8 TC:5 [Crafting]	@i43@:3-12 @i44@:3-9 @i28@ (Nebenhand frei/belegt):6/8 Tech. Komplexität:5 [Herstellung]
+@i43@:3-12 @i44@:3-9 @i45@:+15 @i46@:20 @i28@ (free/occupied off hand):5/7 TC:40	@i43@:3-12 @i44@:3-9 @i45@:+15 @i46@:20 @i28@ (Nebenhand frei/belegt):5/7 Tech. Komplexität:40
+@i43@:3-12 @i44@:3-9 @i45@:+5 @i46@:15 @i28@ (free/occupied off hand):5/7 TC:35 [Crafting]	@i43@:3-12 @i44@:3-9 @i45@:+5 @i46@:15 @i28@ (Nebenhand frei/belegt):5/7 Tech. Komplexität:35 [Herstellung]
+@i43@:3-12 @i44@:3-9 @i46@:12 @i28@ (free/occupied off hand):5/7 TC:20	@i43@:3-12 @i44@:3-9 @i46@:12 @i28@ (Nebenhand frei/belegt):5/7 Tech. Komplexität:20
+@i43@:3-12 @i44@:3-9 @i49@:1-20 @i28@ (free/occupied off hand):6/8 TC:45	@i43@:3-12 @i44@:3-9 @i49@:1-20 @i28@ (Nebenhand frei/belegt):6/8 Tech. Komplexität:45
+@i43@:3-14 @i44@:2-10 @i28@ (free/occupied off hand):8/10 [Chop]	@i43@:3-14 @i44@:2-10 @i28@ (Nebenhand frei/belegt):8/10 [Hieb]
+@i43@:3-14 @i44@:2-10 @i45@:+15 @i28@ (free/occupied off hand):7/9 [Chop]	@i43@:3-14 @i44@:2-10 @i45@:+15 @i28@ (Nebenhand frei/belegt):7/9 [Hieb]
+@i43@:3-14(+20) @i44@:2-10(+9) CR:(+5) Mana:16 @i28@ (free/occupied off hand):11/13 MC:100	@i43@:3-14(+20) @i44@:2-10(+9) CR:(+5) Mana:16 @i28@ (Nebenhand frei/belegt):11/13 Mag. Komplexität:100
+@i43@:3-15 @i48@:3-15 Knockback	@i43@:3-15 @i48@:3-15 Rückstoß
+@i43@:3-6 @i28@ (free/occupied off hand):2/2 Bypasses @i51@	@i43@:3-6 @i28@ (Nebenhand frei/belegt):2/2 Umgeht @i51@
+@i43@:3-9 @i44@:3-12 @i28@ (free/occupied off hand):6/8 TC:10	@i43@:3-9 @i44@:3-12 @i28@ (Nebenhand frei/belegt):6/8 Tech. Komplexität:10
+@i43@:3-9(+16) @i44@:3-12(+12) CR:(+4) Mana:32 @i28@ (free/occupied off hand):10/12 MC:100	@i43@:3-9(+16) @i44@:3-12(+12) CR:(+4) Mana:32 @i28@ (Nebenhand frei/belegt):10/12 Mag. Komplexität:100
+@i43@:30-60 @i44@:5-15 @i46@:15 @i28@:15 TC:75	@i43@:30-60 @i44@:5-15 @i46@:15 @i28@:15 Tech. Komplexität:75
+@i43@:35-50 @i44@:10-20 @i45@:+20 @i28@ (free/occupied off hand):14/18 [Quest]	@i43@:35-50 @i44@:10-20 @i45@:+20 @i28@ (Nebenhand frei/belegt):14/18 [Auftrag]
+@i43@:4-14 @i44@:3-9 @i46@:20 @i28@:8 TC:52 [Crafting]	@i43@:4-14 @i44@:3-9 @i46@:20 @i28@:8 Tech. Komplexität:52 [Herstellung]
+@i43@:4-16 @i44@:3-11 @i28@ (free/occupied off hand):14/18	@i43@:4-16 @i44@:3-11 @i28@ (Nebenhand frei/belegt):14/18
+@i43@:4-16 @i44@:3-11 @i28@ (free/occupied off hand):8/12 @i4@:(-80) MC:40	@i43@:4-16 @i44@:3-11 @i28@ (Nebenhand frei/belegt):8/12 @i4@:(-80) Mag. Komplexität:40
+@i43@:4-16 @i44@:3-11 @i47@:1-20 @i28@ (free/occupied off hand):14/18 MC:40	@i43@:4-16 @i44@:3-11 @i47@:1-20 @i28@ (Nebenhand frei/belegt):14/18 Mag. Komplexität:40
+@i43@:4-16(+12) @i44@:3-11(+12) CR:(+6) Mana:16 @i28@ (free/occupied off hand):16/20 MC:75	@i43@:4-16(+12) @i44@:3-11(+12) CR:(+6) Mana:16 @i28@ (Nebenhand frei/belegt):16/20 Mag. Komplexität:75
+@i43@:4-16(+16) @i44@:3-11(+16) CR:(+8) Mana:20 @i28@ (free/occupied off hand):16/20 MC:100	@i43@:4-16(+16) @i44@:3-11(+16) CR:(+8) Mana:20 @i28@ (Nebenhand frei/belegt):16/20 Mag. Komplexität:100
+@i43@:4-16(+4) @i44@:3-11(+4) CR:(+2) Mana:8 @i28@ (free/occupied off hand):14/18 MC:25	@i43@:4-16(+4) @i44@:3-11(+4) CR:(+2) Mana:8 @i28@ (Nebenhand frei/belegt):14/18 Mag. Komplexität:25
+@i43@:4-16(+8) @i44@:3-11(+8) CR:(+4) Mana:12 @i28@ (free/occupied off hand):15/19 MC:50	@i43@:4-16(+8) @i44@:3-11(+8) CR:(+4) Mana:12 @i28@ (Nebenhand frei/belegt):15/19 Mag. Komplexität:50
+@i43@:4-18 @i44@:3-12 dwarf/elf/align[@i43@:1-42 @i44@:1-24]@i28@ (free/occupied off hand):10/12	@i43@:4-18 @i44@:3-12 Zwerg/Elf/Gesinnung[@i43@:1-42 @i44@:1-24]@i28@ (Nebenhand frei/belegt):10/12
+@i43@:5-10(+10)ROH-@p55@ self and enemy,ROM-SelfHarmx2 @i44@:2-5 @i28@:11 MC:75	@i43@:5-10(+10)Bei Treffer-@p55@ Träger und Gegner,Bei Fehlschlag-doppelter Eigenschaden @i44@:2-5 @i28@:11 Mag. Komplexität:75
+@i43@:5-10(+20) @i44@:3-11 ROH-@p27@ @i28@ (free/occupied off hand):15/19 MC:80	@i43@:5-10(+20) @i44@:3-11 Bei Treffer-@p27@ @i28@ (Nebenhand frei/belegt):15/19 Mag. Komplexität:80
+@i43@:5-12 @i44@:1-8 @i46@:15 @i28@:8 TC:50 [Crafting]	@i43@:5-12 @i44@:1-8 @i46@:15 @i28@:8 Tech. Komplexität:50 [Herstellung]
+@i43@:5-12 @i44@:2-5 @i46@:15 @i28@ (free/occupied off hand):5/7 TC:40 [Crafting]	@i43@:5-12 @i44@:2-5 @i46@:15 @i28@ (Nebenhand frei/belegt):5/7 Tech. Komplexität:40 [Herstellung]
+@i43@:5-15 @i44@:1-9 @i54@:(-100%) Random @p33@ ROM:BoL only targets allies @i28@ (free/occupied off hand):8/10 MC:75 [Chop]	@i43@:5-15 @i44@:1-9 @i54@:(-100%) Zufällig @p33@ Bei Fehlschlag:Blitz nur gegen Verbündete @i28@ (Nebenhand frei/belegt):8/10 Mag. Komplexität:75 [Hieb]
+@i43@:5-15(+15) @i44@:1-8(+8) ROH-@i48@:20-30 on self or enemy @i28@ (free/occupied off hand):9/11 MC:75	@i43@:5-15(+15) @i44@:1-8(+8) Bei Treffer-@i48@:20-30 auf Träger oder Gegner @i28@ (Nebenhand frei/belegt):9/11 Mag. Komplexität:75
+@i43@:5-15(15) @s11@:(+4) ROH-@i43@:@i44@:(10-55) self or enemy double @i43@: on self. @i44@:1-5 @i8@(+5) @i28@ (free/occupied off hand):14/18 MC:90	@i43@:5-15(15) @s11@:(+4) Bei Treffer-@i43@:@i44@:(10-55) Träger oder Gegner, doppelt @i43@: auf Träger. @i44@:1-5 @i8@(+5) @i28@ (Nebenhand frei/belegt):14/18 Mag. Komplexität:90
+@i43@:5-18 @i44@:3-11 @i28@ (free/occupied off hand):8/10 TC:40 [Chop]	@i43@:5-18 @i44@:3-11 @i28@ (Nebenhand frei/belegt):8/10 Tech. Komplexität:40 [Hieb]
+@i43@:5-18 @i44@:3-9 @i46@:15 @i28@:8 TC:20 [Crafting]	@i43@:5-18 @i44@:3-9 @i46@:15 @i28@:8 Tech. Komplexität:20 [Herstellung]
+@i43@:5-20(+10) -Align @i1@:(-20) @p55@/@p33@/@p59@ @i44@:8-16 @i47@:10-15(+10) @i28@ (free/occupied off hand):12/14, On Wear @s19@:(-75), ROH:-20 @s19@, MC:100	@i43@:5-20(+10) -Gesinnung @i1@:(-20) @p55@/@p33@/@p59@ @i44@:8-16 @i47@:10-15(+10) @i28@ (Nebenhand frei/belegt):12/14, Beim Tragen @s19@:(-75), Bei Treffer:-20 @s19@, Mag. Komplexität:100
+@i43@:5-25 @i44@:1-5 @i46@:10 @i28@ (free/occupied off hand):6/8 TC:60	@i43@:5-25 @i44@:1-5 @i46@:10 @i28@ (Nebenhand frei/belegt):6/8 Tech. Komplexität:60
+@i43@:5-25 @i44@:1-7 @i46@:15 @i28@:8 TC:70 [Crafting]	@i43@:5-25 @i44@:1-7 @i46@:15 @i28@:8 Tech. Komplexität:70 [Herstellung]
+@i43@:5-30 @i48@:5-30 It has a nasty surprise when destroyed.	@i43@:5-30 @i48@:5-30 Bei Zerstörung wartet eine böse Überraschung.
+@i43@:5-30 @i48@:5-30 Knockback [Crafting]	@i43@:5-30 @i48@:5-30 Rückstoß [Herstellung]
+@i43@:5-35 @i44@:1-10 @i46@:12 @i28@ (free/occupied off hand):5/7 TC:85 [Crafting]	@i43@:5-35 @i44@:1-10 @i46@:12 @i28@ (Nebenhand frei/belegt):5/7 Tech. Komplexität:85 [Herstellung]
+@i43@:6-13 @i44@:1-4 @i28@ (free/occupied off hand):6/8 [Quest]	@i43@:6-13 @i44@:1-4 @i28@ (Nebenhand frei/belegt):6/8 [Auftrag]
+@i43@:6-14 @i48@:2-20 @i44@:5-10 AoE @i46@:15 @i28@:12 TC:100	@i43@:6-14 @i48@:2-20 @i44@:5-10 Bereich @i46@:15 @i28@:12 Tech. Komplexität:100
+@i43@:6-15 @i44@:1-3 ROH-@p11@ @i28@ (free/occupied off hand):8/10 MC:40 [Chop]	@i43@:6-15 @i44@:1-3 Bei Treffer-@p11@ @i28@ (Nebenhand frei/belegt):8/10 Mag. Komplexität:40 [Hieb]
+@i43@:6-18 @i44@:4-12 @i28@ (free/occupied off hand):14/18	@i43@:6-18 @i44@:4-12 @i28@ (Nebenhand frei/belegt):14/18
+@i43@:8-20 @i44@:6-12 @i28@ (free/occupied off hand):16/20	@i43@:8-20 @i44@:6-12 @i28@ (Nebenhand frei/belegt):16/20
+@i43@:@i44@:1-3(+6) Random @p30@ @i28@:5 MC:80	@i43@:@i44@:1-3(+6) Zufällig @p30@ @i28@:5 Mag. Komplexität:80
+@i43@:@i44@:1-3(+8) @s1@:(-4) @s11@:(-4) @i45@:30(+30) very heavy @i28@:16(-6) CR:(+10) W:(-1000) MaxCarry(-2000) MC:20	@i43@:@i44@:1-3(+8) @s1@:(-4) @s11@:(-4) @i45@:30(+30) sehr schwer @i28@:16(-6) CR:(+10) W:(-1000) Traggewicht(-2000) Mag. Komplexität:20
+@i50@:(+10) @i51@:(+10) MC:40	@i50@:(+10) @i51@:(+10) Mag. Komplexität:40
+@i50@:(+10) @i52@:(+20) MC:20	@i50@:(+10) @i52@:(+20) Mag. Komplexität:20
+@i50@:(+2) @i51@:5(+2) MC:25	@i50@:(+2) @i51@:5(+2) Mag. Komplexität:25
+@i50@:(+3) @i51@:5(+3) MC:50	@i50@:(+3) @i51@:5(+3) Mag. Komplexität:50
+@i50@:(+4) @i51@:5(+4) MC:75	@i50@:(+4) @i51@:5(+4) Mag. Komplexität:75
+@i50@:(+5) @i51@:5(+5) MC:100	@i50@:(+5) @i51@:5(+5) Mag. Komplexität:100
+@i50@:10 @i51@:12 @s5@:-1	@i50@:10 @i51@:12 @s5@:-1
+@i50@:10(+10) @i51@:12(+8) @s5@:-1 MC:100	@i50@:10(+10) @i51@:12(+8) @s5@:-1 Mag. Komplexität:100
+@i50@:10(+12) @i53@:2(+12) MC:75	@i50@:10(+12) @i53@:2(+12) Mag. Komplexität:75
+@i50@:10(+16) @i53@:2(+16) MC:100	@i50@:10(+16) @i53@:2(+16) Mag. Komplexität:100
+@i50@:10(+4) @i51@:12(+2) @s5@:-1 MC:25	@i50@:10(+4) @i51@:12(+2) @s5@:-1 Mag. Komplexität:25
+@i50@:10(+4) @i53@:2(+4) MC:25	@i50@:10(+4) @i53@:2(+4) Mag. Komplexität:25
+@i50@:10(+6) @i51@:12(+4) @s5@:-1 MC:50	@i50@:10(+6) @i51@:12(+4) @s5@:-1 Mag. Komplexität:50
+@i50@:10(+8) @i51@:12(+6) @s5@:-1 MC:75	@i50@:10(+8) @i51@:12(+6) @s5@:-1 Mag. Komplexität:75
+@i50@:10(+8) @i53@:2(+8) MC:50	@i50@:10(+8) @i53@:2(+8) Mag. Komplexität:50
+@i50@:10, Detects Traps TA scaled, Requires Charges TC:40	@i50@:10, Erkennt Fallen je nach technischer Befähigung, Benötigt Ladungen Tech. Komplexität:40
+@i50@:11 @i51@:16 @i53@:@i54@:@i52@:(+40) @i55@:(+70) @i1@:-15 @i56@:-25 MC:60	@i50@:11 @i51@:16 @i53@:@i54@:@i52@:(+40) @i55@:(+70) @i1@:-15 @i56@:-25 Mag. Komplexität:60
+@i50@:11 @i51@:20 @i56@:-25 @i1@:-5	@i50@:11 @i51@:20 @i56@:-25 @i1@:-5
+@i50@:11 @i51@:20 AR:(+20%) @s0@:@s1@:@s5@:(-3) @k1@:(-3/20) @i56@:-25 MC:25	@i50@:11 @i51@:20 AR:(+20%) @s0@:@s1@:@s5@:(-3) @k1@:(-3/20) @i56@:-25 Mag. Komplexität:25
+@i50@:11(+20) @i51@:16 AR:(+30) @i51@(+20%)@i52@:@i55@(-100%) @i56@:-25 MC:100	@i50@:11(+20) @i51@:16 AR:(+30) @i51@(+20%)@i52@:@i55@(-100%) @i56@:-25 Mag. Komplexität:100
+@i50@:12 @i51@:20 @i53@:5 @i54@:-10 @i56@:-10 TC:5	@i50@:12 @i51@:20 @i53@:5 @i54@:-10 @i56@:-10 Tech. Komplexität:5
+@i50@:12 @i51@:21 @i53@:5 @i54@:-10 @i56@:-25 TC:5	@i50@:12 @i51@:21 @i53@:5 @i54@:-10 @i56@:-25 Tech. Komplexität:5
+@i50@:12 @i51@:23 @i53@:5 @i51@:(+20%) @i52@:(-100%) DOT:@i44@,@i47@ @i54@:-10 @i56@:-25 MC:60 cannot be resisted	@i50@:12 @i51@:23 @i53@:5 @i51@:(+20%) @i52@:(-100%) Laufender Schaden:@i44@,@i47@ @i54@:-10 @i56@:-25 Mag. Komplexität:60 kein Widerstand möglich
+@i50@:12 @i51@:23 @i53@:5 @i54@:-10 @i56@:-10 TC:5	@i50@:12 @i51@:23 @i53@:5 @i54@:-10 @i56@:-10 Tech. Komplexität:5
+@i50@:12 @i51@:23 @i53@:5 @i54@:-10 @i56@:-25 TC:5	@i50@:12 @i51@:23 @i53@:5 @i54@:-10 @i56@:-25 Tech. Komplexität:5
+@i50@:12(+10) @i51@:10 @i53@:5 @i54@:-10 AR:(+10) @i56@:-25(+5) MC:50	@i50@:12(+10) @i51@:10 @i53@:5 @i54@:-10 AR:(+10) @i56@:-25(+5) Mag. Komplexität:50
+@i50@:12(+10) @i51@:23 @i53@:5 @i54@:-10 AR:(+10) @i56@:-25(+5) MC:50	@i50@:12(+10) @i51@:23 @i53@:5 @i54@:-10 AR:(+10) @i56@:-25(+5) Mag. Komplexität:50
+@i50@:12(+15) @i51@:10 @i53@:5 @i54@:-10 AR:(+15) @i56@:-25(+10) MC:75	@i50@:12(+15) @i51@:10 @i53@:5 @i54@:-10 AR:(+15) @i56@:-25(+10) Mag. Komplexität:75
+@i50@:12(+15) @i51@:23 @i53@:5 @i54@:-10 AR:(+15) @i56@:-25(+10) MC:75	@i50@:12(+15) @i51@:23 @i53@:5 @i54@:-10 AR:(+15) @i56@:-25(+10) Mag. Komplexität:75
+@i50@:12(+2) @i51@:21(+2) @i53@:5(+20) @i54@:-10(+20) @i52@:(+5) @i55@:(+20) @i56@:-25 MC:40	@i50@:12(+2) @i51@:21(+2) @i53@:5(+20) @i54@:-10(+20) @i52@:(+5) @i55@:(+20) @i56@:-25 Mag. Komplexität:40
+@i50@:12(+2) @i51@:23 @i53@:5 @i54@:-10(+10) @i56@:-20 MC:10	@i50@:12(+2) @i51@:23 @i53@:5 @i54@:-10(+10) @i56@:-20 Mag. Komplexität:10
+@i50@:12(+2) @i51@:23(+2) @i53@:5(+20) @i54@:-10(+20) @i52@:(+5) @i55@:(+20) @i56@:-25 MC:40	@i50@:12(+2) @i51@:23(+2) @i53@:5(+20) @i54@:-10(+20) @i52@:(+5) @i55@:(+20) @i56@:-25 Mag. Komplexität:40
+@i50@:12(+20) @i51@:21 @i53@:5 @i54@:-10 AR:(+20) @i56@:-25(+15) MC:100	@i50@:12(+20) @i51@:21 @i53@:5 @i54@:-10 AR:(+20) @i56@:-25(+15) Mag. Komplexität:100
+@i50@:12(+20) @i51@:23 @i53@:5 @i54@:-10 AR:(+20) @i56@:-25(+15) MC:100	@i50@:12(+20) @i51@:23 @i53@:5 @i54@:-10 AR:(+20) @i56@:-25(+15) Mag. Komplexität:100
+@i50@:12(+5) @i51@:10 @i53@:5 @i54@:-10 AR:(+5) @i56@:-25 MC:25	@i50@:12(+5) @i51@:10 @i53@:5 @i54@:-10 AR:(+5) @i56@:-25 Mag. Komplexität:25
+@i50@:12(+5) @i51@:23 @i53@:5 @i54@:-10 AR:(+5) @i56@:-25 MC:25	@i50@:12(+5) @i51@:23 @i53@:5 @i54@:-10 AR:(+5) @i56@:-25 Mag. Komplexität:25
+@i50@:13 @i51@:23 @i53@:5 @i54@:-10 @i56@:-25 TC:20 [Crafting]	@i50@:13 @i51@:23 @i53@:5 @i54@:-10 @i56@:-25 Tech. Komplexität:20 [Herstellung]
+@i50@:13 @i51@:24 @i53@:5 @i54@:-10 @i56@:-25 TC:20 [Crafting]	@i50@:13 @i51@:24 @i53@:5 @i54@:-10 @i56@:-25 Tech. Komplexität:20 [Herstellung]
+@i50@:13 @i51@:25 @i53@:5 @i54@:-10 @i56@:-25 TC:20 [Crafting]	@i50@:13 @i51@:25 @i53@:5 @i54@:-10 @i56@:-25 Tech. Komplexität:20 [Herstellung]
+@i50@:13 @i51@:25 @i53@:5 @i54@:-5 @i56@:-25 TC:5	@i50@:13 @i51@:25 @i53@:5 @i54@:-5 @i56@:-25 Tech. Komplexität:5
+@i50@:14 @i51@:23 @i53@:5 @i54@:(+10) @i56@:-20(+10) MC:20	@i50@:14 @i51@:23 @i53@:5 @i54@:(+10) @i56@:-20(+10) Mag. Komplexität:20
+@i50@:14 @i51@:23 @i54@:(+10) @i56@:-25(+10) MC:10	@i50@:14 @i51@:23 @i54@:(+10) @i56@:-25(+10) Mag. Komplexität:10
+@i50@:14 @i51@:25 @i53@:5 @i54@:-5 @i56@:-25 @s0@:@s2@:@s1@:@s3@:(+1) MC:50	@i50@:14 @i51@:25 @i53@:5 @i54@:-5 @i56@:-25 @s0@:@s2@:@s1@:@s3@:(+1) Mag. Komplexität:50
+@i50@:14 @i51@:27 @i53@:10 @i54@:-20 @i56@:-25 TC:10	@i50@:14 @i51@:27 @i53@:10 @i54@:-20 @i56@:-25 Tech. Komplexität:10
+@i50@:14 @i51@:30 @i53@:8 @i54@:-20 @i56@:-80 TC:10 [Crafting]	@i50@:14 @i51@:30 @i53@:8 @i54@:-20 @i56@:-80 Tech. Komplexität:10 [Herstellung]
+@i50@:15 @i43@:+15 TC:10	@i50@:15 @i43@:+15 Tech. Komplexität:10
+@i50@:15 @i51@:32 @i53@:30 @i54@:-10 @i56@:-80 TC:10	@i50@:15 @i51@:32 @i53@:30 @i54@:-10 @i56@:-80 Tech. Komplexität:10
+@i50@:15 @i51@:33 @i53@:10 @i54@:-20 @i56@:-80 TC:60	@i50@:15 @i51@:33 @i53@:10 @i54@:-20 @i56@:-80 Tech. Komplexität:60
+@i50@:15 @i51@:36 @i53@:10 @i54@:-20 @i56@:-80 TC:10 [Crafting]	@i50@:15 @i51@:36 @i53@:10 @i54@:-20 @i56@:-80 Tech. Komplexität:10 [Herstellung]
+@i50@:15 @i51@:36 @i53@:30 @i51@(+%20) DOT:@i44@ crit:Self-FTdmg @i54@:-10 @i56@:-80 MC:50	@i50@:15 @i51@:36 @i53@:30 @i51@(+%20) Laufender Schaden:@i44@ krit.:Träger-Energieschaden @i54@:-10 @i56@:-80 Mag. Komplexität:50
+@i50@:15 @i51@:36 @i53@:30 @i54@:-10 @i56@:-80 TC:10	@i50@:15 @i51@:36 @i53@:30 @i54@:-10 @i56@:-80 Tech. Komplexität:10
+@i50@:15 @i51@:37 @i53@:10 @i54@:-20 @i56@:-80 TC:60	@i50@:15 @i51@:37 @i53@:10 @i54@:-20 @i56@:-80 Tech. Komplexität:60
+@i50@:15 @i51@:38 @i53@:10 @i54@:-20 @i56@:-80 TC:10 [Crafting]	@i50@:15 @i51@:38 @i53@:10 @i54@:-20 @i56@:-80 Tech. Komplexität:10 [Herstellung]
+@i50@:15 @i51@:38 @i53@:30 @i54@:-10 @i56@:-80 TC:10	@i50@:15 @i51@:38 @i53@:30 @i54@:-10 @i56@:-80 Tech. Komplexität:10
+@i50@:15 @i51@:5 @s5@:-1 @i51@:(+20%) Crit:@p51@ Visual Effect MC:80	@i50@:15 @i51@:5 @s5@:-1 @i51@:(+20%) Krit.:@p51@ Visueller Effekt Mag. Komplexität:80
+@i50@:15 Lowers light penalty TA scaled, TC:15	@i50@:15 Senkt Dunkelheitsabzug je nach technischer Befähigung, Tech. Komplexität:15
+@i50@:15(+10) @i51@:32 @i53@:10 @i54@:-20 AR:(+10) @i56@:-80(+15) MC:100	@i50@:15(+10) @i51@:32 @i53@:10 @i54@:-20 AR:(+10) @i56@:-80(+15) Mag. Komplexität:100
+@i50@:15(+10) @i51@:36 @i53@:10 @i54@:-20 AR:(+10) @i56@:-80(+15) MC:100	@i50@:15(+10) @i51@:36 @i53@:10 @i54@:-20 AR:(+10) @i56@:-80(+15) Mag. Komplexität:100
+@i50@:15(+4) @i51@:32 @i53@:10 @i54@:-20 AR:(+4) @i56@:-80 MC:25	@i50@:15(+4) @i51@:32 @i53@:10 @i54@:-20 AR:(+4) @i56@:-80 Mag. Komplexität:25
+@i50@:15(+4) @i51@:36 @i53@:10 @i54@:-20 AR:(+4) @i56@:-80 MC:25	@i50@:15(+4) @i51@:36 @i53@:10 @i54@:-20 AR:(+4) @i56@:-80 Mag. Komplexität:25
+@i50@:15(+6) @i51@:32 @i53@:10 @i54@:-20 AR:(+6) @i56@:-80(+5) MC:50	@i50@:15(+6) @i51@:32 @i53@:10 @i54@:-20 AR:(+6) @i56@:-80(+5) Mag. Komplexität:50
+@i50@:15(+6) @i51@:36 @i53@:10 @i54@:-20 AR:(+6) @i56@:-80(+5) MC:50	@i50@:15(+6) @i51@:36 @i53@:10 @i54@:-20 AR:(+6) @i56@:-80(+5) Mag. Komplexität:50
+@i50@:15(+8) @i51@:32 @i53@:10 @i54@:-20 AR:(+8) @i56@:-80(+10) MC:75	@i50@:15(+8) @i51@:32 @i53@:10 @i54@:-20 AR:(+8) @i56@:-80(+10) Mag. Komplexität:75
+@i50@:15(+8) @i51@:36 @i53@:10 @i54@:-20 AR:(+8) @i56@:-80(+10) MC:75	@i50@:15(+8) @i51@:36 @i53@:10 @i54@:-20 AR:(+8) @i56@:-80(+10) Mag. Komplexität:75
+@i50@:15(5) @i51@:15(10) @i53@:15(5) @i54@:10(5) @i52@:5 @i55@:(20) @i56@:-80 MC:20	@i50@:15(5) @i51@:15(10) @i53@:15(5) @i54@:10(5) @i52@:5 @i55@:(20) @i56@:-80 Mag. Komplexität:20
+@i50@:15(5) @i51@:20(10) @i53@:15(5) @i54@:10(5) @i52@:5 @i55@:(20) @i56@:-80 MC:20	@i50@:15(5) @i51@:20(10) @i53@:15(5) @i54@:10(5) @i52@:5 @i55@:(20) @i56@:-80 Mag. Komplexität:20
+@i50@:15(5) @i51@:25(10) @i53@:15(5) @i54@:10(5) @i52@:5 @i55@:(20) @i56@:-80 MC:20	@i50@:15(5) @i51@:25(10) @i53@:15(5) @i54@:10(5) @i52@:5 @i55@:(20) @i56@:-80 Mag. Komplexität:20
+@i50@:16 @i51@:23 @i54@:(+10) @i56@:-40(+10) MC:10	@i50@:16 @i51@:23 @i54@:(+10) @i56@:-40(+10) Mag. Komplexität:10
+@i50@:17 @i51@:40 @i53@:15 @i54@:-20 @i56@:-80 TC:15	@i50@:17 @i51@:40 @i53@:15 @i54@:-20 @i56@:-80 Tech. Komplexität:15
+@i50@:18 @i51@:40 @i53@:10 @i54@:65 @i56@:-80 MA:-Res TC:100	@i50@:18 @i51@:40 @i53@:10 @i54@:65 @i56@:-80 MA:-Res Tech. Komplexität:100
+@i50@:18 @i51@:45 @i53@:10 @i54@:65 @i56@:-80 MA:-Res TC:100	@i50@:18 @i51@:45 @i53@:10 @i54@:65 @i56@:-80 MA:-Res Tech. Komplexität:100
+@i50@:18 @i51@:47 @i53@:10 @i54@:65 @i56@:-80 MA:-Res TC:100	@i50@:18 @i51@:47 @i53@:10 @i54@:65 @i56@:-80 MA:-Res Tech. Komplexität:100
+@i50@:19(+31) @i51@:5 @i53@:(+5) @i56@:-20 @i1@:-10 MC:60	@i50@:19(+31) @i51@:5 @i53@:(+5) @i56@:-20 @i1@:-10 Mag. Komplexität:60
+@i50@:2 @i51@:1 @i1@:+20	@i50@:2 @i51@:1 @i1@:+20
+@i50@:2 @i51@:1 @i53@:(+30) @i56@:+10 @i1@:+20 MC:20	@i50@:2 @i51@:1 @i53@:(+30) @i56@:+10 @i1@:+20 Mag. Komplexität:20
+@i50@:2 @i51@:1 @i53@:10 @i55@:10 TC:10	@i50@:2 @i51@:1 @i53@:10 @i55@:10 Tech. Komplexität:10
+@i50@:2 @i51@:1 @i56@:-10 @i1@:+20	@i50@:2 @i51@:1 @i56@:-10 @i1@:+20
+@i50@:2 @i51@:10 @i56@:+10 @s5@:-1	@i50@:2 @i51@:10 @i56@:+10 @s5@:-1
+@i50@:2 @i51@:15 @s5@:-1	@i50@:2 @i51@:15 @s5@:-1
+@i50@:2 @i51@:5 @s5@:-1	@i50@:2 @i51@:5 @s5@:-1
+@i50@:2 @i51@:5 @s5@:-1 [Quest]	@i50@:2 @i51@:5 @s5@:-1 [Auftrag]
+@i50@:20 @i51@:25 @i53@:10 @i54@:-20 @i56@:-80 TC:60	@i50@:20 @i51@:25 @i53@:10 @i54@:-20 @i56@:-80 Tech. Komplexität:60
+@i50@:20 @i51@:30 @i53@:10 @i54@:-20 @i56@:-80 TC:60	@i50@:20 @i51@:30 @i53@:10 @i54@:-20 @i56@:-80 Tech. Komplexität:60
+@i50@:20 @i51@:30 @i53@:10 @i54@:-20 @i56@:-80 TC:60 [Quest]	@i50@:20 @i51@:30 @i53@:10 @i54@:-20 @i56@:-80 Tech. Komplexität:60 [Auftrag]
+@i50@:20 @i51@:35 @i53@:30 @i56@:-35 TC:20 [Crafting]	@i50@:20 @i51@:35 @i53@:30 @i56@:-35 Tech. Komplexität:20 [Herstellung]
+@i50@:20 @i51@:40 @i53@:30 @i56@:-35 TC:20 [Crafting]	@i50@:20 @i51@:40 @i53@:30 @i56@:-35 Tech. Komplexität:20 [Herstellung]
+@i50@:20 @i51@:45 @i53@:30 @i56@:-35 TC:20 [Crafting]	@i50@:20 @i51@:45 @i53@:30 @i56@:-35 Tech. Komplexität:20 [Herstellung]
+@i50@:20(5) @i51@:15(7) @i53@:10(10) @i54@:-20 @s12@:(+%40) @i56@:-80 MC:40	@i50@:20(5) @i51@:15(7) @i53@:10(10) @i54@:-20 @s12@:(+%40) @i56@:-80 Mag. Komplexität:40
+@i50@:25 @i51@:38 @i53@:20 @i54@:-10 @i52@:20 MA:-Res @s0@:(+3)-@i56@ TC:30	@i50@:25 @i51@:38 @i53@:20 @i54@:-10 @i52@:20 MA:-Res @s0@:(+3)-@i56@ Tech. Komplexität:30
+@i50@:25 @i51@:45 @i53@:20 @i54@:-10 @i52@:20 MA:-Res @s0@:(+3)-@i56@ TC:30	@i50@:25 @i51@:45 @i53@:20 @i54@:-10 @i52@:20 MA:-Res @s0@:(+3)-@i56@ Tech. Komplexität:30
+@i50@:25 @i51@:53 @i53@:20 @i54@:-10 @i52@:20 MA:-Res @s0@:(+3)-@i56@ TC:30	@i50@:25 @i51@:53 @i53@:20 @i54@:-10 @i52@:20 MA:-Res @s0@:(+3)-@i56@ Tech. Komplexität:30
+@i50@:3 @i51@:2 (@i52@:-100%, OtherRes:+20%) DOT:@i44@,@i47@ @i53@:-15 @i55@:(10) MC:50	@i50@:3 @i51@:2 (@i52@:-100%, andere Res.:+20%) Laufender Schaden:@i44@,@i47@ @i53@:-15 @i55@:(10) Mag. Komplexität:50
+@i50@:3 @i51@:2 @i53@:-15 @i55@:10	@i50@:3 @i51@:2 @i53@:-15 @i55@:10
+@i50@:3 @i51@:3 @i53@:2(+10) OtherRes:(+10) MC:25	@i50@:3 @i51@:3 @i53@:2(+10) andere Res.:(+10) Mag. Komplexität:25
+@i50@:3 @i51@:3 @i53@:2(+20) OtherRes:(+20) MC:50	@i50@:3 @i51@:3 @i53@:2(+20) andere Res.:(+20) Mag. Komplexität:50
+@i50@:3 @i51@:3 @i53@:2(+35) OtherRes:(+35) MC:75	@i50@:3 @i51@:3 @i53@:2(+35) andere Res.:(+35) Mag. Komplexität:75
+@i50@:3 @i51@:3 @i53@:2(+50) OtherRes:(+50) MC:100	@i50@:3 @i51@:3 @i53@:2(+50) andere Res.:(+50) Mag. Komplexität:100
+@i50@:3 @i51@:5 @i43@:+7 TC:15	@i50@:3 @i51@:5 @i43@:+7 Tech. Komplexität:15
+@i50@:3 @i51@:5 @i43@:+7 if Dwarf:[@s1@:+2 @s0@:+1 @s2@:+1] TC:15	@i50@:3 @i51@:5 @i43@:+7 als Zwerg:[@s1@:+2 @s0@:+1 @s2@:+1] Tech. Komplexität:15
+@i50@:3 @i51@:7 @s5@:-1 Lowers light penalty MA scaled, MC:40	@i50@:3 @i51@:7 @s5@:-1 Senkt Dunkelheitsabzug je nach magischer Befähigung, Mag. Komplexität:40
+@i50@:3 @i51@:7 @s5@:-1 TC:20 [Crafting]	@i50@:3 @i51@:7 @s5@:-1 Tech. Komplexität:20 [Herstellung]
+@i50@:3 @i51@:7 TC:10 [Crafting]	@i50@:3 @i51@:7 Tech. Komplexität:10 [Herstellung]
+@i50@:3(+10) @i51@:3(+10) @i53@:2(+10) @i54@:@i52@:(+10) MC:50	@i50@:3(+10) @i51@:3(+10) @i53@:2(+10) @i54@:@i52@:(+10) Mag. Komplexität:50
+@i50@:3(+15) @i51@:3(+15) @i53@:2(+15) @i54@:@i52@:(+15) @i56@:(+5) MC:75	@i50@:3(+15) @i51@:3(+15) @i53@:2(+15) @i54@:@i52@:(+15) @i56@:(+5) Mag. Komplexität:75
+@i50@:3(+15) @i51@:7 @s5@:-1 MC:20	@i50@:3(+15) @i51@:7 @s5@:-1 Mag. Komplexität:20
+@i50@:3(+20) @i51@:3(+20) @i53@:2(+20) @i54@:@i52@:(+20) @i56@:(5) MC:100	@i50@:3(+20) @i51@:3(+20) @i53@:2(+20) @i54@:@i52@:(+20) @i56@:(5) Mag. Komplexität:100
+@i50@:3(+5) @i51@:3(+5) @i53@:2(+5) @i54@:@i52@:(+5) MC:25	@i50@:3(+5) @i51@:3(+5) @i53@:2(+5) @i54@:@i52@:(+5) Mag. Komplexität:25
+@i50@:30 (When hit @i49@:3-5 to @k2@ attackers) MC:60	@i50@:30 (Bei Treffer @i49@:3-5 gegen @k2@ Angreifer) Mag. Komplexität:60
+@i50@:30 @i51@:10 TC:10	@i50@:30 @i51@:10 Tech. Komplexität:10
+@i50@:30 @i51@:15 @i53@:20 @i56@:-90 @s0@:(+3) MA:-Res TC:30	@i50@:30 @i51@:15 @i53@:20 @i56@:-90 @s0@:(+3) MA:-Res Tech. Komplexität:30
+@i50@:30 @i51@:20 @i53@:20 @i56@:-90 @s0@:(+3) MA:-Res TC:30	@i50@:30 @i51@:20 @i53@:20 @i56@:-90 @s0@:(+3) MA:-Res Tech. Komplexität:30
+@i50@:30 @i65@:(+30) TC:60	@i50@:30 @i65@:(+30) Tech. Komplexität:60
+@i50@:30 AR(+20%) @s0@:@s1@:@s6@(-3) MaxFT(-95%) MC:20	@i50@:30 AR(+20%) @s0@:@s1@:@s6@(-3) max. Energie(-95%) Mag. Komplexität:20
+@i50@:30 [Crafting]	@i50@:30 [Herstellung]
+@i50@:30(+10) @i51@:10 @p33@ MC:40	@i50@:30(+10) @i51@:10 @p33@ Mag. Komplexität:40
+@i50@:4 @i43@:+2 [Crafting]	@i50@:4 @i43@:+2 [Herstellung]
+@i50@:4 @i51@:17 @i53@:5 @i56@:-10	@i50@:4 @i51@:17 @i53@:5 @i56@:-10
+@i50@:4 @i51@:5 @i53@:3 @i52@:(+80) MC:30	@i50@:4 @i51@:5 @i53@:3 @i52@:(+80) Mag. Komplexität:30
+@i50@:4 @i51@:6 @i43@:+2 TC:5	@i50@:4 @i51@:6 @i43@:+2 Tech. Komplexität:5
+@i50@:45 @i51@:50 @i52@:30 @i53@:30 MA:-Res @i56@:-20 TC:30	@i50@:45 @i51@:50 @i52@:30 @i53@:30 MA:-Res @i56@:-20 Tech. Komplexität:30
+@i50@:5 @i51@:6 @i56@:-10 @s11@:(+5) MC:60	@i50@:5 @i51@:6 @i56@:-10 @s11@:(+5) Mag. Komplexität:60
+@i50@:5 @i51@:7 @i43@:+15 TC:20	@i50@:5 @i51@:7 @i43@:+15 Tech. Komplexität:20
+@i50@:5 @i51@:7 @i53@:3 @k6@:(+2/20) MC:40	@i50@:5 @i51@:7 @i53@:3 @k6@:(+2/20) Mag. Komplexität:40
+@i50@:5(+6) @i51@:7(+12) @i53@:(+38) @i55@:(+10) MC:80	@i50@:5(+6) @i51@:7(+12) @i53@:(+38) @i55@:(+10) Mag. Komplexität:80
+@i50@:5(+6) @i51@:7(+12) @i53@:(+50) @i55@:(+10) MC:80	@i50@:5(+6) @i51@:7(+12) @i53@:(+50) @i55@:(+10) Mag. Komplexität:80
+@i50@:5(+6) @i51@:7(+12) @i53@:3(+20) @i55@:(+10) @i56@:(+20) MC:80	@i50@:5(+6) @i51@:7(+12) @i53@:3(+20) @i55@:(+10) @i56@:(+20) Mag. Komplexität:80
+@i50@:5(+6) @i51@:7(+12) @i53@:3(+8) @i55@:(+10) MC:80	@i50@:5(+6) @i51@:7(+12) @i53@:3(+8) @i55@:(+10) Mag. Komplexität:80
+@i50@:6 @i51@:8 @i43@:+10 TC:10	@i50@:6 @i51@:8 @i43@:+10 Tech. Komplexität:10
+@i50@:6 @i51@:9 @s5@:(+3) TC:60	@i50@:6 @i51@:9 @s5@:(+3) Tech. Komplexität:60
+@i50@:6 @i51@:9 @s5@:-1	@i50@:6 @i51@:9 @s5@:-1
+@i50@:6 @i51@:9 @s5@:-1 @s22@:(+20) @s19@:(-20) MC:40	@i50@:6 @i51@:9 @s5@:-1 @s22@:(+20) @s19@:(-20) Mag. Komplexität:40
+@i50@:7 @i51@:20 (@i52@:-100%, OtherRes:+20%) DOT:@i44@,@i47@ @i53@:2 @i54@:-20 @i56@:-90 MC:50 cannot be resisted	@i50@:7 @i51@:20 (@i52@:-100%, andere Res.:+20%) Laufender Schaden:@i44@,@i47@ @i53@:2 @i54@:-20 @i56@:-90 Mag. Komplexität:50 kein Widerstand möglich
+@i50@:8 @i51@:14 @i53@:5 @i56@:-10(15) @k4@:@k6@:(+2/20) MC:50	@i50@:8 @i51@:14 @i53@:5 @i56@:-10(15) @k4@:@k6@:(+2/20) Mag. Komplexität:50
+@i50@:8 @i51@:14 @i53@:5 Every 5 sec. uses 1 Charge to Heal 4HP. TC:80	@i50@:8 @i51@:14 @i53@:5 Heilt alle 5 Sek. 4 LP für 1 Ladung. Tech. Komplexität:80
+@i50@:9 @i51@:10(+10) @i53@:5(+60) @i56@:-10 MC:60	@i50@:9 @i51@:10(+10) @i53@:5(+60) @i56@:-10 Mag. Komplexität:60
+@i50@:9 @i51@:14 @i53@:5 @i51@:(-50%) @i55@(+20%) @i56@:-10 MC:25	@i50@:9 @i51@:14 @i53@:5 @i51@:(-50%) @i55@(+20%) @i56@:-10 Mag. Komplexität:25
+@i50@:9 @i51@:14 @i53@:5 @i56@:-10 [Crafting]	@i50@:9 @i51@:14 @i53@:5 @i56@:-10 [Herstellung]
+@i50@:9 @i51@:14 @i53@:5 @i56@:5 @k6@:@k5@:@k7@+1/20	@i50@:9 @i51@:14 @i53@:5 @i56@:5 @k6@:@k5@:@k7@+1/20
+@i50@:9 @i51@:16 @i53@:5 @i51@:(+20%) @i52@:(-100%) DOT:@i44@,@i47@ @i56@:-10 MC:10 cannot be resisted	@i50@:9 @i51@:16 @i53@:5 @i51@:(+20%) @i52@:(-100%) Laufender Schaden:@i44@,@i47@ @i56@:-10 Mag. Komplexität:10 kein Widerstand möglich
+@i50@:9 @i51@:16 @i53@:5 @i56@:-10 [Crafting]	@i50@:9 @i51@:16 @i53@:5 @i56@:-10 [Herstellung]
+@i50@:9 @i51@:16 @i53@:5 @k6@:@k5@:@k7@+1/20	@i50@:9 @i51@:16 @i53@:5 @k6@:@k5@:@k7@+1/20
+@i50@:9 @i51@:16(+10) @i53@:5(+60) @i56@:-10 MC:60	@i50@:9 @i51@:16(+10) @i53@:5(+60) @i56@:-10 Mag. Komplexität:60
+@i50@:9 @i51@:17 @i53@:5 @i56@:-10 [Crafting]	@i50@:9 @i51@:17 @i53@:5 @i56@:-10 [Herstellung]
+@i50@:9 @i51@:18 @i53@:5 @i56@-5 @k6@:@k5@:@k7@+1/20	@i50@:9 @i51@:18 @i53@:5 @i56@-5 @k6@:@k5@:@k7@+1/20
+@i50@:9 @i51@:20(+10) @i53@:5(+60) @i56@:-10 MC:60	@i50@:9 @i51@:20(+10) @i53@:5(+60) @i56@:-10 Mag. Komplexität:60
+@i50@:9(+10) @i51@:14 @i53@:5 AR:(+10) @i56@:-10(+2) MC:50	@i50@:9(+10) @i51@:14 @i53@:5 AR:(+10) @i56@:-10(+2) Mag. Komplexität:50
+@i50@:9(+10) @i51@:16 @i53@:5 AR:(+10) @i56@:-10(+2) MC:50	@i50@:9(+10) @i51@:16 @i53@:5 AR:(+10) @i56@:-10(+2) Mag. Komplexität:50
+@i50@:9(+10) @i51@:18 @i53@:5 AR:(+10) @i56@:-10(+2) MC:50	@i50@:9(+10) @i51@:18 @i53@:5 AR:(+10) @i56@:-10(+2) Mag. Komplexität:50
+@i50@:9(+15) @i51@:14 @i53@:5 AR:(+15) @i56@:-10(+4) MC:75	@i50@:9(+15) @i51@:14 @i53@:5 AR:(+15) @i56@:-10(+4) Mag. Komplexität:75
+@i50@:9(+15) @i51@:16 @i53@:5 AR:(+15) @i56@:-10(+4) MC:75	@i50@:9(+15) @i51@:16 @i53@:5 AR:(+15) @i56@:-10(+4) Mag. Komplexität:75
+@i50@:9(+15) @i51@:18 @i53@:5 AR:(+15) @i56@:-10(+4) MC:75	@i50@:9(+15) @i51@:18 @i53@:5 AR:(+15) @i56@:-10(+4) Mag. Komplexität:75
+@i50@:9(+20) @i51@:14 @i53@:5 AR:(+20) @i56@:-10(+6) MC:100	@i50@:9(+20) @i51@:14 @i53@:5 AR:(+20) @i56@:-10(+6) Mag. Komplexität:100
+@i50@:9(+20) @i51@:16 @i53@:5 AR:(+20) @i56@:-10(+6) MC:100	@i50@:9(+20) @i51@:16 @i53@:5 AR:(+20) @i56@:-10(+6) Mag. Komplexität:100
+@i50@:9(+20) @i51@:18 @i53@:5 AR:(+20) @i56@:-10(+6) MC:100	@i50@:9(+20) @i51@:18 @i53@:5 AR:(+20) @i56@:-10(+6) Mag. Komplexität:100
+@i50@:9(+5) @i51@:14 @i53@:5 AR:(+5) @i56@:-10 MC:25	@i50@:9(+5) @i51@:14 @i53@:5 AR:(+5) @i56@:-10 Mag. Komplexität:25
+@i50@:9(+5) @i51@:16 @i53@:5 AR:(+5) @i56@:-10 MC:25	@i50@:9(+5) @i51@:16 @i53@:5 AR:(+5) @i56@:-10 Mag. Komplexität:25
+@i50@:9(+5) @i51@:18 @i53@:5 AR:(+5) @i56@:-10 MC:25	@i50@:9(+5) @i51@:18 @i53@:5 AR:(+5) @i56@:-10 Mag. Komplexität:25
+@i50@:Evil @s19@/2 MC:40	@i50@:Böse @s19@/2 Mag. Komplexität:40
+@i51@:(-50%) @i55@:(+20%) MC:80	@i51@:(-50%) @i55@:(+20%) Mag. Komplexität:80
+@i51@:10 @i56@:-10 TC:5	@i51@:10 @i56@:-10 Tech. Komplexität:5
+@i51@:2 @i43@:+1 Sturdy pair of Gloves [Crafting]	@i51@:2 @i43@:+1 Robuste Handschuhe [Herstellung]
+@i51@:3 @s1@:(+2) DOT:@i44@ MC:40	@i51@:3 @s1@:(+2) Laufender Schaden:@i44@ Mag. Komplexität:40
+@i51@:5 @i43@:+3 AR:(+100%) @i52@(-200%) DOT:@i44@,@i47@ MC:30 ROCH:Self-@i47@:1-10	@i51@:5 @i43@:+3 AR:(+100%) @i52@(-200%) Laufender Schaden:@i44@,@i47@ Mag. Komplexität:30 Bei krit. Treffer:Träger-@i47@:1-10
+@i51@:5 @i43@:+3 TC:5	@i51@:5 @i43@:+3 Tech. Komplexität:5
+@i51@:5 @i43@:+3 [Quest]	@i51@:5 @i43@:+3 [Auftrag]
+@i51@:5 @i56@:(+25) MC:40	@i51@:5 @i56@:(+25) Mag. Komplexität:40
+@i51@:5 @k5@:(+1/20) MC:40	@i51@:5 @k5@:(+1/20) Mag. Komplexität:40
+@i51@:5 @s1@:(+2) MC:20	@i51@:5 @s1@:(+2) Mag. Komplexität:20
+@i51@:5 [Quest]	@i51@:5 [Auftrag]
+@i51@:@i55@:(-50%) @s5@:(+4) @k0@:(+2/20) maxHP:@i44@(-20%) @i50@:10 @i51@:5 MC:50	@i51@:@i55@:(-50%) @s5@:(+4) @k0@:(+2/20) max. LP:@i44@(-20%) @i50@:10 @i51@:5 Mag. Komplexität:50
+@i53@:(+10) @i54@:(+10) @i52@:(+10) @i55@:(+10) @p44@ MC:50	@i53@:(+10) @i54@:(+10) @i52@:(+10) @i55@:(+10) @p44@ Mag. Komplexität:50
+@i53@:(+10) @i54@:(+10) @i52@:(+10) @i55@:(+10) MC:50	@i53@:(+10) @i54@:(+10) @i52@:(+10) @i55@:(+10) Mag. Komplexität:50
+@i53@:(+15) @i54@:(+15) @i52@:(+15) @i55@:(+15) MC:75	@i53@:(+15) @i54@:(+15) @i52@:(+15) @i55@:(+15) Mag. Komplexität:75
+@i53@:(+20) @i54@:(+20) @i52@:(+20) @i55@:(+20) MC:100	@i53@:(+20) @i54@:(+20) @i52@:(+20) @i55@:(+20) Mag. Komplexität:100
+@i53@:(+5) @i54@:(+5) @i52@:(+5) @i55@:(+5) MC:25	@i53@:(+5) @i54@:(+5) @i52@:(+5) @i55@:(+5) Mag. Komplexität:25
+@i64@:+20 for 60 sec.	@i64@:+20 für 60 Sek.
+@i64@:+30 for 120 sec. [Crafting]	@i64@:+30 für 120 Sek. [Herstellung]
+@i65@:(+10) @p35@ MC:20	@i65@:(+10) @p35@ Mag. Komplexität:20
+@i65@:(+40) @s2@:(+4) MC:80	@i65@:(+40) @s2@:(+4) Mag. Komplexität:80
+@i65@:(+40) MC:80	@i65@:(+40) Mag. Komplexität:80
+@i65@:+10  MC:40	@i65@:+10  Mag. Komplexität:40
+@i65@:+40 [Quest]	@i65@:+40 [Auftrag]
+@i68@:+80 for 60 sec.	@i68@:+80 für 60 Sek.
+@k11@:+2/20 for 27 min.[Crafting]	@k11@:+2/20 für 27 Min.[Herstellung]
+@k6@:(+2/20) @i56@:(+20) MC:10	@k6@:(+2/20) @i56@:(+20) Mag. Komplexität:10
+@k6@:+2/20	@k6@:+2/20
+@k8@:+2/20, @k9@:+1/20 [Quest]	@k8@:+2/20, @k9@:+1/20 [Auftrag]
+@s0@+1 @s2@+1 @s1@-1 @s5@-1 @s7@-2 @s4@-3 for 360s [Crafting]	@s0@+1 @s2@+1 @s1@-1 @s5@-1 @s7@-2 @s4@-3 für 360 Sek. [Herstellung]
+@s0@+1 @s2@+1 @s1@-1 @s5@-1 @s7@-2 @s4@-3 for 360s [Gift]	@s0@+1 @s2@+1 @s1@-1 @s5@-1 @s7@-2 @s4@-3 für 360 Sek. [Geschenk]
+@s0@+1 @s2@+1 @s1@-1 @s5@-1 @s7@-2 @s4@-3 for 360s [Quest]	@s0@+1 @s2@+1 @s1@-1 @s5@-1 @s7@-2 @s4@-3 für 360 Sek. [Auftrag]
+@s0@:(+1) @s2@:(+1) @s12@:(+50%)	@s0@:(+1) @s2@:(+1) @s12@:(+50%)
+@s0@:+2 for 27 min. [Crafting]	@s0@:+2 für 27 Min. [Herstellung]
+@s11@:+20 for 60 sec.	@s11@:+20 für 60 Sek.
+@s13@:(x2), @s14@:(-5) MC:40	@s13@:(x2), @s14@:(-5) Mag. Komplexität:40
+@s1@:(+2) TC:25	@s1@:(+2) Tech. Komplexität:25
+@s1@:+2 for 27 min.	@s1@:+2 für 27 Min.
+@s1@:-3 @s3@:+2 @s7@:+1 when carried [Quest]	@s1@:-3 @s3@:+2 @s7@:+1 beim Tragen [Auftrag]
+@s2@:+2 [Quest]	@s2@:+2 [Auftrag]
+@s3@:(+2) MC:20 [Quest]	@s3@:(+2) Mag. Komplexität:20 [Auftrag]
+@s3@:(+2) MC:40	@s3@:(+2) Mag. Komplexität:40
+@s3@:(+2) MC:40 [Quest]	@s3@:(+2) Mag. Komplexität:40 [Auftrag]
+@s3@:+2 @s7@:+1 [Quest]	@s3@:+2 @s7@:+1 [Auftrag]
+@s4@:-1 and +70 Poison Level to the target [Quest]	@s4@:-1 und Geschenkstufe des Ziels +70 [Auftrag]
+@s5@ <8 +1 else -1 [Crafting]	@s5@ <8 +1 sonst -1 [Herstellung]
+@s5@ <8 +1 else -1 [Quest]	@s5@ <8 +1 sonst -1 [Auftrag]
+@s5@:(+2) TC:85 [Crafting]	@s5@:(+2) Tech. Komplexität:85 [Herstellung]
+@s5@:+2 @s1@:+2	@s5@:+2 @s1@:+2
+@s5@:+2 for 27 min.	@s5@:+2 für 27 Min.
+@s7@:(+3) @s3@:(+3) @k11@:(+3/20) @k9@:(+3/20) MC:60	@s7@:(+3) @s3@:(+3) @k11@:(+3/20) @k9@:(+3/20) Mag. Komplexität:60
+AP	AP
+ARCANUM_UI_LANGUAGE controls the language.	ARCANUM_UI_LANGUAGE bestimmt die Sprache.
+Action in progress	Aktion läuft
+Active	Aktiv
+Add favorite	Favorit hinzufügen
+Additional native expressions	Weitere Ausdrücke des Spiels
+Adjust values freely within engine limits. The selected background's rules remain active.	Werte innerhalb der Spielgrenzen frei anpassen. Die Regeln des gewählten Hintergrunds gelten weiterhin.
+Advanced	Erweitert
+After approach	Nach Annäherung
+After:	Danach:
+All	Alle
+Allows use of the picklocks skill.	Ermöglicht den Einsatz von Schlösser knacken.
+Allows you to teleport to known locations.	Ermöglicht die Teleportation zu bekannten Orten.
+Ally AI	Verbündeten-KI
+Already installed	Bereits installiert
+Already used	Bereits verwendet
+Apply	Übernehmen
+Apply display settings	Anzeigeeinstellungen übernehmen
+Armor	Rüstung
+Assign	Zuweisen
+Assign quick slot	Schnellplatz belegen
+Assign quick slot · LB/RB: scroll · LT/RT: filter	Schnellplatz belegen · LB/RB: blättern · LT/RT: filtern
+Attack	Angreifen
+Auto allies	Verbündete automatisch steuern
+Automatic	Automatisch
+Automatic pickup	Automatisch aufheben
+Automatic saves	Automatische Spielstände
+Available	Verfügbar
+Back	Zurück
+Back to options	Zurück zu den Optionen
+Background name	Name des Hintergrunds
+Backing up and verifying saved games	Spielstände werden gesichert und geprüft
+Before and after combat, and before changing areas.	Vor und nach Kämpfen sowie vor Gebietswechseln.
+Bonus to picklock skill +10%	Bonus auf Schlösser knacken +10%
+Bonus to picklock skill +5% [Crafting]	Bonus auf Schlösser knacken +5% [Herstellung]
+Bonuses added to retained effects. Use Advanced for percentages and bounds.	Boni ergänzen die beibehaltenen Effekte. Unter Erweitert kannst du Prozentwerte und Grenzen festlegen.
+Boosts @s4@ by 10 points for 60 sec.	Erhöht @s4@ für 60 Sek. um 10 Punkte.
+Borderless fullscreen	Randloses Vollbild
+Borderless fullscreen uses the desktop resolution.	Randloses Vollbild verwendet die Desktop-Auflösung.
+Both sectors are safe. Explore the island or return to the menu to replay the tutorial.	Beide Gebiete sind sicher. Erkunde die Insel oder kehre ins Menü zurück, um das Tutorial zu wiederholen.
+Both sizes are converted to 256 colors, compatible with the classic game.	Beide Größen werden für das klassische Spiel in 256 Farben umgewandelt.
+Button label size	Schriftgröße der Schaltflächen
+By click	Per Klick
+By coordinates	Nach Koordinaten
+Camera mode	Kameramodus
+Can be repaired and reused if not destroyed [Crafting]	Kann repariert und wiederverwendet werden, sofern nicht zerstört [Herstellung]
+Cancel	Abbrechen
+Cancelling language change…	Sprachwechsel wird abgebrochen …
+Casts a bolt of raw lightning on target.	Schleudert einen Blitz auf das Ziel.
+Casts a light that lowers light penalty around the target.	Erzeugt Licht und senkt den Dunkelheitsabzug um das Ziel.
+Casts any random spell:30% chance you will be the target	Wirkt einen zufälligen Zauber. Mit 30% Wahrscheinlichkeit trifft er dich selbst.
+Causes blindness for 10sec. @i45@:-30 for affected enemies.	Blendet Gegner 10 Sek. lang. Für Betroffene gilt @i45@:-30.
+Causes physical damage to the target.	Fügt dem Ziel körperlichen Schaden zu.
+Change portrait	Porträt ändern
+Change without moving	Ohne Verschieben wechseln
+Changes unavailable	Änderungen nicht verfügbar
+Change…	Ändern …
+Character sheet	Charakterbogen
+Checking UAP and Hotfixes…	UAP und Hotfixes werden geprüft …
+Checking and changing the save directory…	Spielstandordner wird geprüft und geändert …
+Checking and preparing…	Prüfung und Vorbereitung laufen …
+Checking for updates…	Suche nach Updates …
+Checking game files	Spieldateien werden geprüft
+Checking languages…	Sprachen werden geprüft …
+Choose Note, then By click. Mark the house [A]. Use the on-screen keyboard to name the note and save it.	Wähle Notiz und dann Per Klick. Markiere das Haus [A]. Benenne die Notiz mit der Bildschirmtastatur und speichere sie.
+Choose a category such as Weapons. All shows every category again.	Wähle eine Kategorie wie Waffen. Mit Alle siehst du wieder alle Kategorien.
+Choose an image in the open dialog.	Wähle im geöffneten Fenster ein Bild.
+Choose directory…	Ordner wählen …
+Choose image…	Bild wählen …
+Classic	Klassisch
+Clearer local maps	Schärfere Ortskarten
+Click Remove again to confirm.	Klicke zur Bestätigung erneut auf Entfernen.
+Click [R3] to cycle targets. Attack [A], then click [L3] to end your turn.	Drücke [R3], um das Ziel zu wechseln. Greife an [A] und beende deinen Zug mit [L3].
+Click here to stop automatic travel.	Klicke hier, um die automatische Reise anzuhalten.
+Click near the fireplace to move the guard there.	Klicke neben den Kamin, damit der Wächter dorthin geht.
+Click the map to choose a destination. You can add several waypoints to the route. Then click here to start automatic travel.	Klicke auf die Karte, um ein Ziel zu wählen. Du kannst mehrere Wegpunkte setzen. Klicke dann hier, um die automatische Reise zu starten.
+Click the map to place your note.	Klicke auf die Karte, um deine Notiz zu platzieren.
+Click the search field and type a few letters. Clear it to see your whole pack again.	Klicke ins Suchfeld und gib einige Buchstaben ein. Leere es, um wieder den gesamten Rucksack zu sehen.
+Click the small link button on the guard’s portrait to detach him from the party.	Klicke auf das kleine Kettensymbol am Porträt des Wächters, um ihn von der Gruppe zu lösen.
+Click to control	Zum Steuern klicken
+Click to stop the spell	Zum Beenden des Zaubers klicken
+Click your hero’s portrait at the top left to take control again.	Klicke oben links auf das Porträt deines Helden, um wieder die Kontrolle zu übernehmen.
+Clicking Send emails your message and launcher version to the Arcanum Renaissance developer through Amazon Web Services. If you enter an email address, the developer can reply to it. Your message and any address you provide are kept only in the developer’s mailbox.	Mit Senden übermittelst du deine Nachricht und die Launcher-Version per E-Mail über Amazon Web Services an den Entwickler von Arcanum Renaissance. Gibst du eine E-Mail-Adresse an, kann er dir antworten. Nachricht und Adresse werden nur in seinem Postfach aufbewahrt.
+Close the game before updating.	Schließe vor dem Update das Spiel.
+Close the journal [B]. Press [Left] to open your character sheet. Switch sections with [LB] / [RB].	Schließe das Tagebuch [B]. Öffne mit [Left] den Charakterbogen. Wechsle mit [LB] / [RB] die Abschnitte.
+Close the map [B]. Press [Up] to open the journal.	Schließe die Karte [B]. Öffne mit [Up] das Tagebuch.
+Close the map and open the journal. Its tabs separate quests, rumours and other discoveries.	Schließe die Karte und öffne das Tagebuch. Die Register trennen Aufträge, Gerüchte und andere Entdeckungen.
+Close the panel [B] to return to your character.	Schließe das Fenster [B], um zu deiner Figur zurückzukehren.
+Close the panel [B]. Hold [RB], point at Schematics and release to see crafting components.	Schließe das Fenster [B]. Halte [RB], zeige auf Baupläne und lass los, um die benötigten Teile zu sehen.
+Close the panel [B]. Press Start and open Options. Under Graphics, set Camera mode to Free or Follow Camera, then return to the game [B].	Schließe das Fenster [B]. Drücke Start und öffne die Optionen. Wähle unter Grafik als Kameramodus Frei oder Verfolgerkamera und kehre ins Spiel zurück [B].
+Close the panel and hold Shift to see the second bank of ten quick slots.	Schließe das Fenster und halte die Umschalttaste, um die zweite Reihe mit zehn Schnellplätzen zu sehen.
+Close the panel to return to your character.	Schließe das Fenster, um zu deiner Figur zurückzukehren.
+Close your pack [B]. Hold [LB], then squeeze [LT] to see the second set of quick slots.	Schließe den Rucksack [B]. Halte [LB] und drücke [LT], um die zweite Schnellleiste zu sehen.
+Close your sheet [B]. Hold [RB], point at Magic and release. Highlight Agility of Fire, open quick slots [X], choose slot two and confirm [A].	Schließe den Charakterbogen [B]. Halte [RB], zeige auf Magie und lass los. Markiere Behändigkeit von Feuer, öffne die Schnellleiste [X], wähle Platz zwei und bestätige [A].
+Clue to find Liam.	Hinweis auf Liams Aufenthaltsort.
+Combat log	Kampfprotokoll
+Companion	Gefährte
+Companion turn	Gefährte am Zug
+Companions	Gefährten
+Companions can switch weapons and use consumables, including rare ones. Recognized quest items are protected. You can take manual control at any time.	Gefährten können Waffen wechseln und Verbrauchsgegenstände nutzen, auch seltene. Erkannte Auftragsgegenstände sind geschützt. Du kannst jederzeit selbst die Kontrolle übernehmen.
+Companions collect items from the ground. Yes is the original game’s default.	Gefährten heben Gegenstände vom Boden auf. Im Originalspiel ist Ja voreingestellt.
+Companions: change after the current action	Gefährten: Wechsel nach der aktuellen Aktion
+Compare equipment	Ausrüstung vergleichen
+Comparison is enabled. Hover over the guard’s sword to see its details alongside your equipped weapon.	Der Vergleich ist aktiv. Zeige auf das Schwert des Wächters, um es neben deiner angelegten Waffe zu sehen.
+Confirm	Bestätigen
+Confirm / Back	Bestätigen / Zurück
+Confirm / interact	Bestätigen / Interagieren
+Consumables	Verbrauchsgegenstände
+Contains Renford's research on the Dark Elves.	Enthält Renfords Forschungen über die Dunkelelfen.
+Continue without installing	Ohne Installation fortfahren
+Controlled	Gesteuert
+Convert to HD	In HD umwandeln
+Coordinates	Koordinaten
+Coordinates on this map. Tab moves to the next field.	Koordinaten auf dieser Karte. Tab springt zum nächsten Feld.
+Copy: %s	Kopie: %s
+Could not add equipment: reduce quantities and try again.	Ausrüstung konnte nicht hinzugefügt werden. Verringere die Mengen und versuche es erneut.
+Could not complete the directory change. Check access permissions and available space. Original saves are preserved.	Ordnerwechsel fehlgeschlagen. Prüfe Zugriffsrechte und freien Speicher. Die ursprünglichen Spielstände bleiben erhalten.
+Could not display this image.	Bild konnte nicht angezeigt werden.
+Could not open the file picker.	Dateiauswahl konnte nicht geöffnet werden.
+Could not prepare the portrait.	Porträt konnte nicht vorbereitet werden.
+Could not restore settings. Choose another mode.	Einstellungen konnten nicht wiederhergestellt werden. Wähle einen anderen Modus.
+Could not save. No changes applied.	Speichern fehlgeschlagen. Keine Änderungen übernommen.
+Could not save. Please try again.	Speichern fehlgeschlagen. Bitte erneut versuchen.
+Could not send. Check connection and text (10–2000 characters).	Senden fehlgeschlagen. Prüfe die Verbindung und den Text (10–2000 Zeichen).
+Could not store this setting. The previous directory remains active and your saves are preserved there.	Einstellung konnte nicht gespeichert werden. Der bisherige Ordner bleibt aktiv und deine Spielstände bleiben dort erhalten.
+Creates 3x3 poison curtain @i47@:15-25 per sec. lasts 30 sec.	Erzeugt 30 Sek. lang eine Giftwolke (3x3). @i47@:15-25 pro Sek.
+Creates a magickal shield on target.	Erzeugt einen magischen Schild um das Ziel.
+Creates an impassable magickal stone wall.	Errichtet eine unpassierbare magische Steinmauer.
+Creates an impassable magickal wall of force.	Errichtet ein unpassierbares magisches Kraftfeld.
+Creates undead follower from targeted corpse for 6 min.	Erweckt die gewählte Leiche für 6 Min. als untoten Gefährten.
+Crit Rate:(+5), @k8@:(+1/20) MC:40	Krit. Trefferchance:(+5), @k8@:(+1/20) Mag. Komplexität:40
+Crit Rate:+2 @i52@:+20 @s6@:+1 @k2@:+2/20	Krit. Trefferchance:+2 @i52@:+20 @s6@:+1 @k2@:+2/20
+Critical failure chance	Chance auf kritischen Fehlschlag
+Critical failure severity	Schwere kritischer Fehlschläge
+Critical hit chance	Chance auf kritischen Treffer
+Critical hit severity	Wirkung kritischer Treffer
+Current location	Aktueller Ort
+Currently equipped	Derzeit angelegt
+Cursor: %d W, %d S	Zeiger: %d W, %d S
+Cursor: —	Zeiger: —
+Custom	Benutzerdefiniert
+Custom effects are stored in modern-ui/background-effects.mes. Back up this file with your saves.	Eigene Effekte liegen in modern-ui/background-effects.mes. Sichere diese Datei zusammen mit deinen Spielständen.
+Customize background	Hintergrund anpassen
+Customize…	Anpassen …
+Deals @i43@:15-25 when stepped on.	Beim Betreten @i43@:15-25.
+Deals @i43@:5-10 and immobilises for 10 sec. when stepped on.	Beim Betreten @i43@:5-10 und 10 Sek. bewegungsunfähig.
+Deals @i44@:10+CurrentFT to the target [Crafting]	Fügt dem Ziel @i44@:10+aktuelle Energie zu [Herstellung]
+Deals @i44@:10+CurrentFT to the targets	Fügt den Zielen @i44@:10+aktuelle Energie zu
+Decreases strength and damage resistance of the target.	Senkt Stärke und Schadensresistenz des Ziels.
+Default location	Standardordner
+Defaults	Standardwerte
+Delete	Löschen
+Demons consider this meat tasty.	Dämonen finden dieses Fleisch köstlich.
+Detonates all planted plastiques.	Zündet alle platzierten Plastiksprengsätze.
+Disabled	Deaktiviert
+Discover what makes Arcanum Renaissance different from the base game. Meet the guard and learn to travel and fight together.	Entdecke die Besonderheiten von Arcanum Renaissance. Lerne den Wächter kennen und übe mit ihm das Reisen und Kämpfen.
+Disintegrates targeted objects, opponents and their items.	Löst anvisierte Objekte, Gegner und deren Gegenstände auf.
+Dismiss	Entlassen
+Dismiss familiar	Vertrauten entlassen
+Display	Anzeige
+Display mode	Anzeigemodus
+Done	Fertig
+Don’t ask again	Nicht mehr fragen
+Doubles the target creature's base speed.	Verdoppelt die Grundgeschwindigkeit der gewählten Kreatur.
+Download	Herunterladen
+Download & select	Herunterladen und auswählen
+Downloading %s · %d%%	Download von %s · %d%%
+Downloading UAP	UAP wird heruntergeladen
+Downloading UAP Hotfixes	UAP-Hotfixes werden heruntergeladen
+Downloading language…	Sprache wird heruntergeladen …
+Drag the image to frame the face. Use the wheel or buttons to zoom.	Ziehe das Bild, um das Gesicht einzurahmen. Zoome mit dem Mausrad oder den Schaltflächen.
+Drop	Ablegen
+Dug ancient burial ground and file cabinets for this.	Dafür musste ich auf einem alten Gräberfeld und in Aktenschränken wühlen.
+Each campaign keeps its saves in a separate subdirectory. You can choose to move existing saves.	Jede Kampagne speichert in einem eigenen Unterordner. Du kannst vorhandene Spielstände verschieben.
+Edge scroll speed	Scrolltempo am Rand
+Effects	Effekte
+Electrical resistance	Elektrizitätsresistenz
+Email for replies (optional)	E-Mail für Antworten (optional)
+Enable Compare equipment, then hover over the sword given by the guard.	Aktiviere Ausrüstung vergleichen und zeige dann auf das Schwert, das du vom Wächter erhalten hast.
+Enable Expert	Expertenmodus aktivieren
+Enabled	Aktiviert
+End turn	Zug beenden
+Enemies and automatic allies consider light, obstacles and hazards. They plan their turn or reassess the situation between actions in real time.	Gegner und automatisch gesteuerte Verbündete berücksichtigen Licht, Hindernisse und Gefahren. Sie planen ihren Zug oder bewerten in Echtzeit nach jeder Aktion die Lage neu.
+Enemy AI	Gegner-KI
+Enemy turn	Gegner am Zug
+English	Englisch
+Enter a valid email address or leave it blank.	Gib eine gültige E-Mail-Adresse ein oder lass das Feld leer.
+Enter: new line	Eingabe: neue Zeile
+Environment override	Umgebungsvariable hat Vorrang
+Equip	Anlegen
+Equip or remove a weapon or armour. You can then restore your preferred equipment.	Lege eine Waffe oder Rüstung an oder ab. Danach kannst du deine bevorzugte Ausrüstung wieder anlegen.
+Equipment	Ausrüstung
+Error code: %d (0x%08X)	Fehlercode: %d (0x%08X)
+Escape cancels. Backspace clears the binding.	Esc bricht ab. Die Rücktaste löscht die Belegung.
+Example: reaction -20, alignment max -200	Beispiel: reaction -20, alignment max -200
+Exclusive fullscreen	Exklusives Vollbild
+Experience gain	Erfahrungsgewinn
+Expert	Experte
+Explodes for 10-100 acid damage to items [Crafting]	Explosion verursacht 10-100 Säureschaden an Gegenständen [Herstellung]
+Extracting UAP	UAP wird entpackt
+Face the guard and interact [A]. Choose a reply with [D-pad] and confirm [A] to invite him along.	Wende dich dem Wächter zu und sprich ihn an [A]. Wähle mit [D-pad] eine Antwort und bestätige [A], um ihn einzuladen.
+Failed	Fehlgeschlagen
+Fatigue	Energie
+Favorites	Favoriten
+Feedbacks	Rückmeldungen
+Find an item...	Gegenstand suchen ...
+Fire resistance	Feuerresistenz
+Follow	Folgen
+Follow Camera	Verfolgerkamera
+Follow the installed game language.	Sprache der installierten Spielversion verwenden.
+Follow the plotted route	Der geplanten Route folgen
+Follows you and sheds light around itself.	Folgt dir und erhellt die Umgebung.
+Found on the crashsite on the name Preston Radiffe.	An der Absturzstelle auf den Namen Preston Radiffe gefunden.
+Free	Frei
+French	Französisch
+Game difficulty stays the same. You can adjust enemy and ally AI separately in %s, under %s.	Der Schwierigkeitsgrad bleibt gleich. Unter %s im Bereich %s kannst du Gegner- und Verbündeten-KI getrennt einstellen.
+Game folder	Spielordner
+Game language	Spielsprache
+Game rules	Spielregeln
+Gamepad	Gamepad
+Gamepad support	Gamepad-Unterstützung
+General reaction	Allgemeine Reaktion
+Generate HD maps?	HD-Karten erstellen?
+Generation stopped; you can resume here.	Erstellung angehalten. Du kannst hier fortfahren.
+Give to %s	An %s geben
+Go back [B] and choose Rest from [RB] wheel to see how long you can rest.	Gehe zurück [B] und wähle im Rad [RB] Rasten, um die mögliche Rastdauer zu sehen.
+Go back [B] and open Skills with [RB] wheel. Highlight Pick Pocket, open quick slots [X] and confirm slot three [A].	Gehe zurück [B] und öffne im Rad [RB] die Fertigkeiten. Markiere Taschendiebstahl, öffne die Schnellleiste [X] und bestätige Platz drei [A].
+Good boy	Braver Junge
+Graphics	Grafik
+Grouped — click = to ungroup	Gruppiert — zum Trennen auf = klicken
+Guard’s mission: the exits are open. Cross to the east and fight the three wolves in turn-based combat.	Auftrag des Wächters: Die Ausgänge sind offen. Gehe nach Osten und bekämpfe die drei Wölfe im rundenbasierten Modus.
+HD map ready	HD-Karte bereit
+HD maps are already ready.	HD-Karten sind bereits fertig.
+HD maps are ready.	HD-Karten sind fertig.
+Halves fatigue consumption for 180 sec. [Crafting]	Halbiert den Energieverbrauch für 180 Sek. [Herstellung]
+Halves fatigue consumption for 60 sec.	Halbiert den Energieverbrauch für 60 Sek.
+Halves the target's @s6@ for 60 sec.	Halbiert @s6@ des Ziels für 60 Sek.
+Halves the target's willpower.	Halbiert die Willenskraft des Ziels.
+Healing Robot Spider, it's awesome.	Eine heilende Roboterspinne. Einfach großartig.
+Heals 20pts of health [Crafting]	Heilt 20 Lebenspunkte [Herstellung]
+Heals all HP, poison, injuries, scars. +160 @i44@ [Crafting]	Heilt alle Lebenspunkte, Vergiftungen, Verletzungen und Narben. +160 @i44@ [Herstellung]
+Heals the target's health a bit.	Heilt einige Lebenspunkte des Ziels.
+Heals the target's health, injuries and scars.	Heilt Lebenspunkte, Verletzungen und Narben des Ziels.
+Heals up to 120pts of Health, Poison, Fatigue, MA scaled.	Heilt je nach magischer Befähigung bis zu 120 Punkte Leben, Gift und Energie.
+Heals up to 120pts of Poison, MA scaled.	Heilt je nach magischer Befähigung bis zu 120 Punkte Gift.
+Heals up to 20pts of Health, MA scaled.	Heilt je nach magischer Befähigung bis zu 20 Lebenspunkte.
+Heals up to 80pts of Health, MA scaled.	Heilt je nach magischer Befähigung bis zu 80 Lebenspunkte.
+Helps traveling in the Void.	Hilft bei Reisen durch die Leere.
+Highlight the gold coins and open the item menu with the left face button [X]. Under Send to, select the guard [A]. Set the amount and confirm [A].	Markiere die Goldmünzen und öffne mit der linken Aktionstaste [X] das Gegenstandsmenü. Wähle unter Senden an den Wächter [A]. Lege die Menge fest und bestätige [A].
+Highlight the potion and open its menu [X]. Choose Assign quick slot [A], then confirm the first slot [A].	Markiere den Trank und öffne sein Menü [X]. Wähle Schnellplatz belegen [A] und bestätige den ersten Platz [A].
+Ignores the party’s Charisma limit.	Ignoriert die durch Charisma gesetzte Gruppengrenze.
+Import	Importieren
+Import an image…	Bild importieren …
+Import and use	Importieren und verwenden
+Import failed. Check that the data/portrait folder is writable.	Import fehlgeschlagen. Prüfe, ob du in den Ordner data/portrait schreiben kannst.
+Import portrait	Porträt importieren
+Import portrait…	Porträt importieren …
+Imported. Select the language to activate it.	Importiert. Wähle die Sprache aus, um sie zu aktivieren.
+In Merwin’s inventory, drag the potion given by the guard to quick slot 1.	Ziehe in Merwins Inventar den Trank des Wächters auf Schnellplatz 1.
+In progress	In Arbeit
+In your inventory, right-click the stack of gold coins. Under Send to, choose the guard. Set the amount and confirm.	Klicke im Inventar mit der rechten Maustaste auf den Goldstapel. Wähle unter Senden an den Wächter. Lege die Menge fest und bestätige.
+In your party	In deiner Gruppe
+In-game result	Ergebnis im Spiel
+Increases the damage of unarmed attacks by 2.	Erhöht den Schaden unbewaffneter Angriffe um 2.
+Increases the reaction of others to you by 30.	Verbessert die Reaktion anderer auf dich um 30.
+Increases the target's beauty by 4.	Erhöht die Schönheit des Ziels um 4.
+Increases the target's constitution by 4.	Erhöht die Konstitution des Ziels um 4.
+Increases the target's dexterity by 4.	Erhöht die Geschicklichkeit des Ziels um 4.
+Increases the target's strength by 4.	Erhöht die Stärke des Ziels um 4.
+Initiative sets the order at the top. Hover over a target to preview the AP cost, attack, then end the turn.	Die Initiative bestimmt die Reihenfolge oben. Zeige auf ein Ziel, um die AP-Kosten zu sehen. Greife an und beende deinen Zug.
+Install	Installieren
+Installed	Installiert
+Installed version: 	Installierte Version: 
+Installed version: %s	Installierte Version: %s
+Installing UAP data	UAP-Daten werden installiert
+Installing the update…	Update wird installiert …
+Insufficient AP	Nicht genug AP
+Insufficient fatigue	Nicht genug Energie
+Interact	Interagieren
+Invalid coordinates or outside the displayed map.	Ungültige Koordinaten oder außerhalb der angezeigten Karte.
+Invalid pack	Ungültiges Paket
+Invisibility on use for 80 sec.	Macht bei Benutzung 80 Sek. lang unsichtbar.
+Invisibility on wear, @s12@:(-100%) DOT:HP,@i44@ MC:75	Beim Tragen unsichtbar, @s12@:(-100%) laufend:LP,@i44@ Mag. Komplexität:75
+It's Mithril, what did you expect?	Es ist Mithril. Was hast du erwartet?
+Item menu · LB/RB: member · LT/RT: filter	Gegenstandsmenü · LB/RB: Figur · LT/RT: filtern
+Item menu · LT/RT: filter	Gegenstandsmenü · LT/RT: filtern
+Items	Gegenstände
+Its magnetic inversion bubble protects for @i51@:20 TC:50	Das magnetische Umkehrfeld schützt mit @i51@:20 Tech. Komplexität:50
+Keep	Behalten
+Keep Classic	Klassisch beibehalten
+Keep personal information out of the message. No logs, saves or computer identifiers are attached. The connection requires your IP address, but the feedback service does not record it in application logs.	Schreibe keine persönlichen Daten in die Nachricht. Protokolle, Spielstände und Gerätekennungen werden nicht angehängt. Die Verbindung erfordert deine IP-Adresse. Der Feedbackdienst speichert sie nicht in den Anwendungsprotokollen.
+Keep the packs on disk.	Pakete auf dem Laufwerk behalten.
+Keep these display settings? Reverting in %d s.	Diese Anzeigeeinstellungen behalten? Zurücksetzen in %d Sek.
+Key bindings	Tastenbelegung
+Keyboard / mouse	Tastatur / Maus
+Known to have died	Nachweislich verstorben
+LB: quick slots · RB: menus · LT / RT: zoom · L3: switch member · Start: pause	LB: Schnellleiste · RB: Menüs · LT / RT: Zoom · L3: Figur wechseln · Start: Pause
+LB: quick slots · RB: menus · LT / RT: zoom · Start: pause	LB: Schnellleiste · RB: Menüs · LT / RT: Zoom · Start: Pause
+LT + left (-) / right (+) · LB/RB (member) · RT (section)	LT + links (-) / rechts (+) · LB/RB (Figur) · RT (Abschnitt)
+LT + left (-) / right (+) · LB/RB (section)	LT + links (-) / rechts (+) · LB/RB (Abschnitt)
+Language change cancelled	Sprachwechsel abgebrochen
+Language change failed	Sprachwechsel fehlgeschlagen
+Language selected	Sprache ausgewählt
+Languages	Sprachen
+Last active shortcut	Letzte aktive Tastenkombination
+Last known location	Letzter bekannter Ort
+Last known locations. Some earlier separations cannot be recovered.	Zuletzt bekannte Orte. Einige frühere Trennungen lassen sich nicht rekonstruieren.
+Last observation; their position may have changed.	Letzte Beobachtung. Die Position kann sich geändert haben.
+Later	Später
+Launch the game automatically	Spiel automatisch starten
+Leave combat	Kampf verlassen
+Left the party — reason not recorded	Gruppe verlassen — Grund unbekannt
+Legendary Potion gives +1 to All Stats Permanently.	Legendärer Trank: dauerhaft +1 auf alle Attribute.
+Let the combat AI control companions	Gefährten von der Kampf-KI steuern lassen
+Level cap	Levelgrenze
+Line %d: %s	Zeile %d: %s
+List changed. Please select again.	Liste geändert. Bitte erneut auswählen.
+Local archive	Lokales Archiv
+Log: modern-ui/.map-work/generation.log	Protokoll: modern-ui/.map-work/generation.log
+Low strength	Zu geringe Stärke
+Lowers light penalty TA scaled [Crafting]	Senkt den Dunkelheitsabzug je nach technischer Befähigung [Herstellung]
+Lowers light penalty [Crafting]	Senkt den Dunkelheitsabzug [Herstellung]
+Magic resistance	Magieresistenz
+Maintained spells	Aufrechterhaltene Zauber
+Makes living targets flee	Treibt lebende Ziele in die Flucht
+Makes living targets flee [Crafting]	Treibt lebende Ziele in die Flucht [Herstellung]
+Makes living targets flee [Quest]	Treibt lebende Ziele in die Flucht [Auftrag]
+Makes the target invisible to undead unless provoked.	Macht das Ziel für Untote unsichtbar, solange es sie nicht provoziert.
+Manage languages…	Sprachen verwalten …
+Manual allies	Verbündete manuell steuern
+Maps of towns and dungeons are made from your installed game files.	Stadt- und Verlieskarten werden aus deinen installierten Spieldateien erstellt.
+Maximum fatigue	Maximale Energie
+Maximum health	Maximale Lebenspunkte
+Menu / journal	Menü / Tagebuch
+Menu wheel (hold)	Menürad (halten)
+Menus	Menüs
+Middle click	Mittelklick
+Mind controls the targeted animal.	Übernimmt die Kontrolle über das gewählte Tier.
+Mouse 4	Maustaste 4
+Mouse 5	Maustaste 5
+Move	Bewegen
+Move down	Nach unten
+Move east with [LS] to find the three wolves. Use the top face button [Y] to enter combat. Stay in turn-based mode.	Gehe mit [LS] nach Osten zu den drei Wölfen. Beginne mit der oberen Aktionstaste [Y] den Kampf. Bleibe im rundenbasierten Modus.
+Move existing saves to this directory?	Vorhandene Spielstände in diesen Ordner verschieben?
+Move left	Nach links
+Move right	Nach rechts
+Move saves	Spielstände verschieben
+Move the guard towards the fireplace with the left stick.	Bewege den Wächter mit dem linken Stick zum Kamin.
+Move up	Nach oben
+Movement	Bewegung
+Movement / navigation	Bewegung / Navigation
+Moves randomly and draws enemy attention [Crafting]	Bewegt sich zufällig und lenkt Gegner ab [Herstellung]
+Movies and ending slides.	Filme und Abspannbilder.
+Negative reactions	Negative Reaktionen
+New combat AI	Neue Kampf-KI
+New location	Neuer Ort
+News	Neuigkeiten
+Next	Weiter
+Next >	Weiter >
+Next character (Tab)	Nächste Figur (Tab)
+Next party member	Nächstes Gruppenmitglied
+Next target	Nächstes Ziel
+No	Nein
+No controller connected	Kein Controller angeschlossen
+No entries in this section.	Keine Einträge in diesem Abschnitt.
+No entries match your search.	Keine passenden Einträge gefunden.
+No installed pack	Kein Paket installiert
+No longer available at this location	An diesem Ort nicht mehr verfügbar
+No numeric effects.	Keine Zahlenwerte.
+No path / blocked	Kein Weg / blockiert
+None	Keine
+Not during combat.	Nicht im Kampf.
+Note	Notiz
+Note text...	Notiztext ...
+Older releases on GitHub	Ältere Versionen auf GitHub
+On your character sheet, click the face to choose or import a portrait. Then close this panel: Cancel keeps your current portrait.	Klicke im Charakterbogen auf das Gesicht, um ein Porträt auszuwählen oder zu importieren. Schließe dann das Fenster. Mit Abbrechen behältst du das bisherige Porträt.
+Open Magic. Drag the spell from the Agility of Fire scroll to quick slot 2. Casting it consumes the scroll.	Öffne Magie. Ziehe den Zauber der Schriftrolle Behändigkeit von Feuer auf Schnellplatz 2. Beim Zaubern wird die Schriftrolle verbraucht.
+Open Note, choose By click, then click near the house, write a landmark and save it. You can also choose By coordinates to enter an exact location.	Öffne Notiz, wähle Per Klick und klicke neben das Haus. Trage einen Orientierungspunkt ein und speichere ihn. Mit Nach Koordinaten kannst du den Ort genau angeben.
+Open Quests [A]. Point at In progress with [RS] and confirm [A] to filter the list.	Öffne Aufträge [A]. Zeige mit [RS] auf In Arbeit und bestätige [A], um die Liste zu filtern.
+Open Skills. Drag Pick Pocket to quick slot 3.	Öffne Fertigkeiten. Ziehe Taschendiebstahl auf Schnellplatz 3.
+Open the character sheet to review attributes, skills and points available when levelling up.	Öffne den Charakterbogen, um Attribute, Fertigkeiten und die beim Levelaufstieg verfügbaren Punkte zu sehen.
+Open the combat log to read attacks and outcomes. Defeat all three wolves.	Öffne das Kampfprotokoll, um Angriffe und Ergebnisse zu sehen. Besiege alle drei Wölfe.
+Open the island’s local map. Unexplored areas remain covered.	Öffne die Ortskarte der Insel. Unerforschte Gebiete bleiben verdeckt.
+Open the rest panel to review the available durations, then close it.	Öffne das Rastfenster, sieh dir die möglichen Rastzeiten an und schließe es wieder.
+Open the schematics panel to inspect crafting components.	Öffne die Baupläne, um die benötigten Teile zu sehen.
+Open your inventory. Worn equipment appears on the left and the pack in the middle.	Öffne dein Inventar. Links siehst du die angelegte Ausrüstung, in der Mitte den Rucksack.
+Optional installation: choose an option.	Optionale Installation: Wähle eine Option.
+Original background effects	Ursprüngliche Hintergrundeffekte
+Original edition	Originalausgabe
+Original effects: kept	Ursprüngliche Effekte: beibehalten
+Original effects: replaced	Ursprüngliche Effekte: ersetzt
+Originals only	Nur Originale
+Other	Sonstiges
+Out of range	Außer Reichweite
+Pacifies every animal in the vicinity.	Besänftigt alle Tiere in der Nähe.
+Paralyzes targets for 6 sec.	Lähmt Ziele für 6 Sek.
+Paralyzes the target for 6 sec.	Lähmt das Ziel für 6 Sek.
+Pause	Pause
+Permanent:+1 to Mental, -1 to Physical Stats.	Dauerhaft: geistige Attribute +1, körperliche -1.
+Permanent:+1 to Physical, -1 to Mental Stats.	Dauerhaft: körperliche Attribute +1, geistige -1.
+Personal background	Eigener Hintergrund
+Personal history	Vorgeschichte
+Personal note	Persönliche Notiz
+Physical resistance	Körperliche Resistenz
+Play	Spielen
+Play now	Jetzt spielen
+Play without updating	Ohne Update spielen
+Point at Weapons with [RS] and confirm [A] to filter your pack.	Zeige mit [RS] auf Waffen und bestätige [A], um den Rucksack zu filtern.
+Point at the combat log with [RS] and open it [A] to review attacks. Defeat all three wolves.	Zeige mit [RS] auf das Kampfprotokoll und öffne es [A], um Angriffe zu prüfen. Besiege alle drei Wölfe.
+Point at the highlighted companion control with [RS] and confirm [A] to switch between manual and automatic turns.	Zeige mit [RS] auf die markierte Gefährtensteuerung und bestätige [A], um zwischen manuellen und automatischen Zügen zu wechseln.
+Point at the small link on the guard’s portrait with [RS] and confirm [A] to detach him.	Zeige mit [RS] auf das kleine Kettensymbol am Porträt des Wächters und bestätige [A], um ihn zu lösen.
+Pointer / radial selection	Zeiger / Radauswahl
+Pointer speed	Zeigergeschwindigkeit
+Poison leaks across this robotic spider's legs.	Über die Beine dieser Roboterspinne läuft Gift.
+Poison resistance	Giftresistenz
+Position: %d W, %d S	Position: %d W, %d S
+Position: —	Position: —
+Positive reactions	Positive Reaktionen
+Preparation complete	Vorbereitung abgeschlossen
+Preparation could not be completed.	Vorbereitung konnte nicht abgeschlossen werden.
+Preparation incomplete. Please check the log.	Vorbereitung unvollständig. Prüfe das Protokoll.
+Prepare (about 8 GB)	Vorbereiten (ca. 8 GB)
+Preparing French text	Französische Texte werden vorbereitet
+Preparing HD maps	HD-Karten werden vorbereitet
+Press Escape and open Options. Under Graphics, set Camera mode to Free or Follow Camera, then return to the game.	Drücke Esc und öffne die Optionen. Wähle unter Grafik als Kameramodus Frei oder Verfolgerkamera und kehre ins Spiel zurück.
+Press L3 to switch back to your hero.	Drücke L3, um wieder zu deinem Helden zu wechseln.
+Press L3 to switch to the guard, then move him towards the fireplace with [LS].	Drücke L3, um zum Wächter zu wechseln. Bewege ihn dann mit [LS] zum Kamin.
+Press [Down] to open your inventory. Use [D-pad] to move between items.	Öffne mit [Down] das Inventar. Wechsle mit [D-pad] zwischen Gegenständen.
+Press [Right] to open the island map.	Öffne mit [Right] die Inselkarte.
+Press a key	Taste drücken
+Prevents magick from operating on the target.	Schützt das Ziel vor der Wirkung von Magie.
+Prevents wild animals from attacking for 338 sec.	Hält wilde Tiere 338 Sek. lang von Angriffen ab.
+Previous	Zurück
+Previous party member	Vorheriges Gruppenmitglied
+Previous settings restored.	Vorherige Einstellungen wiederhergestellt.
+Primary	Primär
+Privacy	Datenschutz
+Prohibits the target from casting magickal spells.	Hindert das Ziel am Zaubern.
+Quantities added to the usual equipment.	Diese Mengen ergänzen die übliche Ausrüstung.
+Quick slots	Schnellleiste
+RELEASE NOTES	VERSIONSHINWEISE
+Raises a magickal wind that pushes your opponents away.	Ein magischer Wind stößt deine Gegner zurück.
+Raises the target from the dead.	Erweckt das Ziel von den Toten.
+Range	Reichweite
+Read	Lesen
+Readability	Lesbarkeit
+Ready to play the installed version.	Die installierte Version ist spielbereit.
+Recovered from the save; date unknown.	Aus Spielstand übernommen. Datum unbekannt.
+Recovery incomplete. Please check launcher.log.	Wiederherstellung unvollständig. Prüfe launcher.log.
+Reduces 80 poison levels.	Senkt die Giftstufe um 80.
+Refresh	Aktualisieren
+Release LB / L1	LB / L1 loslassen
+Release RB / R1	RB / R1 loslassen
+Remaining	Verbleibend
+Remove	Entfernen
+Remove favorite	Favorit entfernen
+Renders the target paralyzed.	Lähmt das Ziel.
+Replacement media	Ersatzmedien
+Requires %s %s (%s has %s).	Erfordert %s %s (%s hat %s).
+Reserved key: use a letter, arrow or Space.	Reservierte Taste: Verwende einen Buchstaben, eine Pfeiltaste oder die Leertaste.
+Reset crop	Ausschnitt zurücksetzen
+Resolution	Auflösung
+Restores 100 Health and 100 Fatigue.	Stellt 100 Lebenspunkte und 100 Energie wieder her.
+Restores 20pts of fatigue [Crafting]	Stellt 20 Energie wieder her [Herstellung]
+Restores 60 Health and 60 Fatigue [Crafting]	Stellt 60 Lebenspunkte und 60 Energie wieder her [Herstellung]
+Restores up to 30pts of Fatigue, MA scaled.	Stellt je nach magischer Befähigung bis zu 30 Energie wieder her.
+Restores up to 70pts of Fatigue, MA scaled.	Stellt je nach magischer Befähigung bis zu 70 Energie wieder her.
+Resume	Fortsetzen
+Resume from Options > Graphics > Clearer local maps.	Unter Optionen > Grafik > Schärfere Ortskarten fortsetzen.
+Return to All, then hover over an item. Read its card on the right and scroll through longer descriptions.	Wähle wieder Alle und zeige auf einen Gegenstand. Lies die Angaben rechts und scrolle durch längere Beschreibungen.
+Revert	Rückgängig
+Round	Runde
+S	S
+Save directory	Spielstandordner
+Save loaded. Level cap reset to uncapped and XP gain to 100%. Change them in Options > Game.	Spielstand geladen. Levelgrenze aufgehoben und EP-Gewinn wieder bei 100%. Änderungen unter Optionen > Spiel.
+Saved language unavailable	Gespeicherte Sprache nicht verfügbar
+Saves with the same names already exist in this directory. None were replaced. Choose another directory or change directories without moving saves.	Dieser Ordner enthält gleichnamige Spielstände. Keiner wurde ersetzt. Wähle einen anderen Ordner oder wechsle ohne Verschieben.
+Search items…	Gegenstände suchen …
+Search this section...	Abschnitt durchsuchen ...
+Select	Auswählen
+Select All [A], then point at an item with [RS] to read its details.	Wähle Alle [A] und zeige mit [RS] auf einen Gegenstand, um seine Details zu lesen.
+Select a key to change its binding.	Wähle eine Taste, um ihre Belegung zu ändern.
+Select a weapon or armour in your pack. Use the top face button [Y] to equip it.	Wähle im Rucksack eine Waffe oder Rüstung. Lege sie mit der oberen Aktionstaste [Y] an.
+Select the detached guard and move him near the fireplace.	Wähle den abgetrennten Wächter und schicke ihn zum Kamin.
+Select the link on the portrait again [A] so the guard follows you.	Wähle erneut das Kettensymbol am Porträt [A], damit der Wächter dir folgt.
+Select the search box [A]. On Steam Deck, press [Steam] + [DeckX] together to type. Clear the search afterwards.	Wähle das Suchfeld [A]. Drücke auf dem Steam Deck zum Tippen gleichzeitig [Steam] + [DeckX]. Leere danach das Suchfeld.
+Select your portrait [A] to see the available faces. Go back [B] to keep your current portrait.	Wähle dein Porträt [A], um die verfügbaren Gesichter zu sehen. Gehe zurück [B], um dein Porträt zu behalten.
+Selected	Ausgewählt
+Sellable	Verkäuflich
+Send	Senden
+Send to	Senden an
+Sending…	Wird gesendet …
+Separate effects with commas or line breaks. Operators: +, -, %, *, /, min, max. Alignment: 10 units = 1 displayed point.	Trenne Effekte durch Kommas oder Zeilenumbrüche. Operatoren: +, -, %, *, /, min, max. Gesinnung: 10 Einheiten = 1 angezeigter Punkt.
+Service not configured: no sending or collection.	Dienst nicht eingerichtet. Es werden keine Daten gesendet oder erfasst.
+Service not configured: sending unavailable.	Dienst nicht eingerichtet. Senden nicht möglich.
+Sets the target's minimum magick resistance to 50.	Setzt die Mindestmagieresistenz des Ziels auf 50.
+Settings applied, but could not be saved.	Einstellungen übernommen, Speichern fehlgeschlagen.
+Settings saved.	Einstellungen gespeichert.
+Shift + 	Umschalt + 
+Shift + click: transfer stack	Umschalt + Klick: Stapel übertragen
+Shocks every opponent around the caster.	Versetzt allen Gegnern um den Zaubernden einen Stromschlag.
+Shovel of a gravekeeper from Caladon.	Schaufel eines Totengräbers aus Caladon.
+Show / hide HUD	HUD ein-/ausblenden
+Show all quests. Select the wolf quest, mark it with a star [A] and pin it [A] to track it on screen.	Zeige alle Aufträge an. Wähle den Wolfsauftrag, markiere ihn mit einem Stern [A] und hefte ihn an [A], um ihn auf dem Bildschirm zu verfolgen.
+Show notes	Notizen anzeigen
+Shrinks the target, can access tight caves.	Schrumpft das Ziel, damit es enge Höhlen betreten kann.
+Size: %s. Size worn by %s: %s.	Größe: %s. Von %s getragene Größe: %s.
+Skip	Überspringen
+Skip [View]	Überspringen [View]
+Skip and don’t ask again	Überspringen und nicht mehr fragen
+Slows down time for your enemies, making them slower.	Verlangsamt die Zeit und damit deine Gegner.
+Sort inventory	Inventar sortieren
+South (S)	Süden (S)
+Space	Leertaste
+Spanish (existing installation)	Spanisch (vorhandene Installation)
+Spawns a mighty halfling for aid if you won ancient game.	Ruft einen mächtigen Halbling zu Hilfe, wenn du das uralte Spiel gewonnen hast.
+Spawns a random enemy '@p53@' animal on target.	Ruft beim Ziel ein zufälliges feindliches Tier „@p53@“ herbei.
+Special rules (Educator, Day Mage…) still come from the chosen background, even when its numeric effects are replaced.	Sonderregeln (Lehrmeister, Tagesmagier …) gelten weiterhin für den gewählten Hintergrund, auch wenn du seine Zahlenwerte ersetzt.
+Star a quest, try Favourites, then pin the wolf quest to track it on the HUD.	Markiere einen Auftrag mit einem Stern, teste die Favoriten und hefte den Wolfsauftrag an, um ihn im HUD zu verfolgen.
+Start generation…	Erstellung starten …
+Start tutorial	Tutorial starten
+Starting in %d s	Start in %d Sek.
+Starting money (empty = background)	Startkapital (leer = Hintergrund)
+Stick dead zone	Stick-Totzone
+Stop tracking quest	Auftrag nicht mehr verfolgen
+Stopped waiting	Warten beendet
+Store all your keys together	Bewahrt alle Schlüssel zusammen auf
+Stuns living targets for 1-5 sec. [Crafting]	Betäubt lebende Ziele für 1-5 Sek. [Herstellung]
+Subtitles	Untertitel
+Summons a permanent familiar that scales with MA.	Ruft dauerhaft einen Vertrauten herbei. Seine Stärke hängt von der magischen Befähigung ab.
+Summons a swarm of insects that slows the target.	Ruft einen Insektenschwarm herbei, der das Ziel verlangsamt.
+Summons an animal follower, scales with MA.	Ruft einen tierischen Gefährten herbei. Seine Stärke hängt von der magischen Befähigung ab.
+Switch combat mode	Kampfmodus wechseln
+Switch to “%s” to choose your destination and start automatic travel.	Wechsle zu „%s“, um dein Ziel zu wählen und die automatische Reise zu starten.
+TRAVEL JOURNAL	REISETAGEBUCH
+Take manual control of companions	Gefährten selbst steuern
+Take off	Ausziehen
+Talk to the guard in the house and ask him to join you.	Sprich mit dem Wächter im Haus und bitte ihn, dich zu begleiten.
+Tarantian, press from Unified Kingdom, Amy loves it.	Der Tarantian, eine Zeitung aus dem Vereinigten Königreich. Amy liebt sie.
+Target	Ziel
+Teleports you to the surface entrance of the current area.	Teleportiert dich zum oberirdischen Eingang dieses Gebiets.
+Text not saved: check the modern-ui folder and try again.	Text nicht gespeichert. Prüfe den Ordner modern-ui und versuche es erneut.
+Text preview	Textvorschau
+Text size	Textgröße
+Thank you, your feedback was sent.	Vielen Dank, deine Rückmeldung wurde gesendet.
+The catalogue already contains 999 custom portraits.	Der Katalog enthält bereits 999 eigene Porträts.
+The catalogue changed or has gaps in its numbering. Check userport.mes and restart the game.	Der Katalog wurde geändert oder die Nummerierung ist lückenhaft. Prüfe userport.mes und starte das Spiel neu.
+The exits are open. Plot a route to the house to the east on the map, then click Follow the plotted route.	Die Ausgänge sind offen. Plane auf der Karte eine Route zum Haus im Osten und klicke auf Der geplanten Route folgen.
+The exits are open. Press [Right]. Mark a route east with [RS] and confirm [A]. Select Follow the plotted route [A].	Die Ausgänge sind offen. Drücke [Right]. Markiere mit [RS] eine Route nach Osten und bestätige [A]. Wähle Der geplanten Route folgen [A].
+The guard’s portrait shows his health and fatigue. Click the floor to walk together.	Das Porträt des Wächters zeigt Leben und Energie an. Klicke auf den Boden, um gemeinsam loszugehen.
+The installed pack is invalid or incompatible. See Manage languages.	Das installierte Paket ist ungültig oder inkompatibel. Siehe Sprachen verwalten.
+The latest release notes will appear here.	Hier erscheinen die aktuellen Versionshinweise.
+The portrait will be stored in your next save.	Das Porträt wird im nächsten Spielstand gespeichert.
+The save directory has been changed.	Der Spielstandordner wurde geändert.
+There is a rabbit inside.	Darin ist ein Kaninchen.
+This directory cannot be used. Choose a separate directory with a shorter path.	Dieser Ordner ist ungeeignet. Wähle einen eigenen Ordner mit kürzerem Pfad.
+This directory is already in use.	Dieser Ordner wird bereits verwendet.
+This familiar will disappear permanently. Dismiss it?	Dieser Vertraute wird für immer verschwinden. Entlassen?
+This grasshopper follows and heals you.	Dieser Grashüpfer folgt dir und heilt dich.
+This mode is unavailable on this display.	Dieser Modus ist auf diesem Bildschirm nicht verfügbar.
+This quest is not in progress	Dieser Auftrag läuft nicht
+Tilt [LS] to walk with the guard. Push it all the way to run. His portrait shows his health and fatigue.	Neige [LS], um mit dem Wächter zu gehen. Drücke den Stick ganz durch, um zu laufen. Sein Porträt zeigt Leben und Energie an.
+Toggle companion control. In manual mode, allies with consecutive turns can share their turn.	Wechsle die Gefährtensteuerung. Bei manueller Steuerung können Verbündete, die direkt nacheinander an der Reihe sind, ihren Zug teilen.
+Track quest	Auftrag verfolgen
+Tracked quest	Verfolgter Auftrag
+Train your party members up to your level.	Bilde Gruppenmitglieder bis zu deinem Level aus.
+Transfer all >	Alles übertragen >
+Transforms the target into a sheep.	Verwandelt das Ziel in ein Schaf.
+Try search, favourites or a quest filter to narrow the journal list.	Grenze die Tagebuchliste über die Suche, Favoriten oder einen Auftragsfilter ein.
+Turns target into a mindless slave for 60 sec.	Macht das Ziel für 60 Sek. zum willenlosen Sklaven.
+Turns the target into an invulnerable stone.	Verwandelt das Ziel in einen unverwundbaren Stein.
+Tutorial	Tutorial
+Unavailable	Nicht verfügbar
+Uncapped	Unbegrenzt
+Ungrouped — click / to group	Getrennt — zum Gruppieren auf / klicken
+Unidentified location	Unbekannter Ort
+Unknown status	Status unbekannt
+Unlimited companions	Unbegrenzte Gefährten
+Unreadable or oversized image. PNG, JPEG or BMP; up to 8,192 pixels per side, 24 megapixels and 64 MB.	Bild unlesbar oder zu groß. PNG, JPEG oder BMP mit höchstens 8.192 Pixeln pro Seite, 24 Megapixeln und 64 MB.
+Up/down: row · Left/right: adjust · LB/RB: tabs	Oben/unten: Zeile · Links/rechts: ändern · LB/RB: Register
+Update	Update
+Update check unavailable. You can still play.	Updateprüfung nicht möglich. Du kannst trotzdem spielen.
+Update installed. Enjoy your journey!	Update installiert. Gute Reise!
+Update unavailable. Your previous version is preserved.	Update nicht verfügbar. Deine bisherige Version bleibt erhalten.
+Use	Benutzen
+Use [LT] / [RT] to zoom on the map. Pan with [LS] and point with [RS].	Zoome auf der Karte mit [LT] / [RT]. Verschiebe sie mit [LS] und zeige mit [RS] auf ein Ziel.
+Use it to safely trigger traps on doors or containers.	Löst Fallen an Türen oder Behältern gefahrlos aus.
+Use the link button to have the guard follow you again.	Klicke auf das Kettensymbol, damit der Wächter dir wieder folgt.
+Use the wheel to zoom. Graphics options let the camera follow your character or move freely.	Zoome mit dem Mausrad. In den Grafikoptionen kannst du die Kamera deiner Figur folgen lassen oder frei bewegen.
+Use this portrait	Dieses Porträt verwenden
+Use to learn new Crafting Recipe	Benutzen, um einen neuen Bauplan zu lernen
+Uses your Heal skill to restore health and cure injuries.	Nutzt deine Fertigkeit Heilen, um Lebenspunkte wiederherzustellen und Verletzungen zu heilen.
+Verifying download	Download wird geprüft
+Verifying downloaded files…	Heruntergeladene Dateien werden geprüft …
+Vibration	Vibration
+View original	Original ansehen
+Visual effects and messages	Visuelle Effekte und Meldungen
+Volume	Lautstärke
+W	W
+WOAH, you got the real one?	Donnerwetter, du hast das echte Exemplar?
+Waiting at this location	Wartet an diesem Ort
+Weapons	Waffen
+Welcome to Arcanum Renaissance. Move with [LS] and point with [RS]. Confirm with [A] and go back with [B]. Press [View] to skip optional lessons.	Willkommen bei Arcanum Renaissance. Bewege dich mit [LS] und zeige mit [RS] auf ein Ziel. Bestätige mit [A] und gehe mit [B] zurück. Mit [View] überspringst du freiwillige Übungen.
+Welcome to Arcanum Renaissance. This tutorial introduces the mod’s features. Some steps require a keyboard, even when playing with a controller.	Willkommen bei Arcanum Renaissance. Dieses Tutorial zeigt dir die Funktionen der Mod. Für einige Schritte brauchst du auch beim Spielen mit Controller eine Tastatur.
+Welcome to the island	Willkommen auf der Insel
+West (W)	Westen (W)
+When available	Wenn verfügbar
+Wherever is Roseborough, I should ask locals about it.	Wo wohl Roseborough liegt? Ich sollte die Leute hier fragen.
+Which controls would you like to learn?	Welche Steuerung möchtest du lernen?
+Who needs followers when you can craft one?	Wer braucht Gefährten, wenn man sich selbst einen bauen kann?
+Windowed	Fenstermodus
+With Compare equipment enabled [A], point at the guard’s sword to compare it with your weapon.	Aktiviere Ausrüstung vergleichen [A] und zeige auf das Schwert des Wächters, um es mit deiner Waffe zu vergleichen.
+Write your character's history here…	Schreibe hier die Geschichte deiner Figur …
+XP gain	EP-Gewinn
+Yes	Ja
+You can use it to dig up Treasures.	Damit kannst du Schätze ausgraben.
+You like it? Star it on GitHub!	Gefällt es dir? Gib uns einen Stern auf GitHub!
+Your game is up to date.	Dein Spiel ist auf dem neuesten Stand.
+Your movement keys move the character.	Mit den Bewegungstasten steuerst du deine Figur.
+Your movement keys pan the camera.	Mit den Bewegungstasten bewegst du die Kamera.
+Your saves are available in the new directory. Some original files could not be removed and were retained.	Deine Spielstände liegen im neuen Ordner. Einige Originaldateien konnten nicht entfernt werden und bleiben erhalten.
+ZIP import: place the file in modern-ui/language-packs/	ZIP-Import: Datei unter modern-ui/language-packs/ ablegen
+Zoom in on the house with + or the wheel. Drag the map to see the other part of the island.	Zoome mit + oder dem Mausrad zum Haus. Ziehe die Karte, um den anderen Teil der Insel zu sehen.
+Zoom in with [RT] and out with [LT].	Vergrößere mit [RT] und verkleinere mit [LT].
+Zoom out / in	Verkleinern / Vergrößern
+[Crafting: @t0@] +10 Poison Level to the target.	[Herstellung: @t0@] Giftstufe des Ziels +10.
+[Crafting: @t0@] Cure for all (made up) diseases.	[Herstellung: @t0@] Heilmittel gegen alle (eingebildeten) Krankheiten.
+[Crafting: @t0@] Folk cure for backpain.	[Herstellung: @t0@] Hausmittel gegen Rückenschmerzen.
+[Crafting: @t0@] For recreation and resuscitation.	[Herstellung: @t0@] Zur Erholung und Wiederbelebung.
+[Crafting: @t0@] Natural painkillers.	[Herstellung: @t0@] Natürliche Schmerzmittel.
+[Crafting: @t0@] Recommended on cold and fevers.	[Herstellung: @t0@] Empfohlen bei Erkältung und Fieber.
+[Crafting: @t0@] Rue, its smell scares away cats.	[Herstellung: @t0@] Weinraute. Ihr Geruch vertreibt Katzen.
+[Crafting: @t0@] Used for anxiety in folk medicine.	[Herstellung: @t0@] In der Volksmedizin gegen Angstzustände eingesetzt.
+[Crafting: @t1@] +20 Poison Level to the target.	[Herstellung: @t1@] Giftstufe des Ziels +20.
+[Crafting: @t1@] @d7040@	[Herstellung: @t1@] @d7040@
+[Crafting: @t1@] @s1@:-1 @s2@:-1 for 27min.	[Herstellung: @t1@] @s1@:-1 @s2@:-1 für 27 Min.
+[Crafting: @t1@] Compound used in Cameras.	[Herstellung: @t1@] Verbindung für Fotoapparate.
+[Crafting: @t1@] Diet supplements.	[Herstellung: @t1@] Nahrungsergänzungsmittel.
+[Crafting: @t1@] Ideal for cleaning.	[Herstellung: @t1@] Ideal zum Reinigen.
+[Crafting: @t1@] Leyden jar.	[Herstellung: @t1@] Leidener Flasche.
+[Crafting: @t1@] Made in Vendigroth?	[Herstellung: @t1@] In Vendigroth hergestellt?
+[Crafting: @t1@] Medical substance.	[Herstellung: @t1@] Medizinischer Wirkstoff.
+[Crafting: @t1@] Metal is a good conductor.	[Herstellung: @t1@] Metall leitet gut.
+[Crafting: @t1@] Smells of jessamine.	[Herstellung: @t1@] Duftet nach Jasmin.
+[Crafting: @t1@] These are not poisonous.	[Herstellung: @t1@] Diese sind ungiftig.
+[Crafting: @t1@] Used for alcohol.	[Herstellung: @t1@] Für die Alkoholherstellung.
+[Crafting: @t2@] A thin piece of metal wire.	[Herstellung: @t2@] Ein dünnes Stück Metalldraht.
+[Crafting: @t2@] Accumulates big charges of energy.	[Herstellung: @t2@] Speichert große Energiemengen.
+[Crafting: @t2@] Conduct power from batteries.	[Herstellung: @t2@] Leitet Strom aus Batterien.
+[Crafting: @t2@] Conducts electrcity across installation.	[Herstellung: @t2@] Leitet Strom durch die Anlage.
+[Crafting: @t2@] High-frequency electro-transmiter.	[Herstellung: @t2@] Hochfrequenzsender.
+[Crafting: @t2@] Holds energy charge.	[Herstellung: @t2@] Speichert eine elektrische Ladung.
+[Crafting: @t2@] Use to convert electricity into heat.	[Herstellung: @t2@] Wandelt Strom in Wärme um.
+[Crafting: @t2@][Food]	[Herstellung: @t2@][Nahrung]
+[Crafting: @t3@] @d7041@	[Herstellung: @t3@] @d7041@
+[Crafting: @t3@] Dangerous substance.	[Herstellung: @t3@] Gefährlicher Stoff.
+[Crafting: @t3@] Distilled crude oil used in lamps.	[Herstellung: @t3@] Destilliertes Erdöl für Lampen.
+[Crafting: @t3@] Empty can, washed in the rain.	[Herstellung: @t3@] Leere Dose, vom Regen ausgewaschen.
+[Crafting: @t3@] Gunpowder, can cause explosions.	[Herstellung: @t3@] Schießpulver. Kann explodieren.
+[Crafting: @t3@] Industry standard fertilizer.	[Herstellung: @t3@] Handelsüblicher Dünger.
+[Crafting: @t3@] Personal hygiene could not hurt.	[Herstellung: @t3@] Etwas Körperpflege könnte nicht schaden.
+[Crafting: @t3@] Salt used to preserve the meat.	[Herstellung: @t3@] Salz zum Pökeln von Fleisch.
+[Crafting: @t3@] Soft reactive metal.	[Herstellung: @t3@] Weiches, reaktionsfreudiges Metall.
+[Crafting: @t3@] Staple of every house.	[Herstellung: @t3@] Gehört in jeden Haushalt.
+[Crafting: @t3@] Used to produce cosmetics.	[Herstellung: @t3@] Zur Herstellung von Kosmetika.
+[Crafting: @t3@] Wood scorched to the coal.	[Herstellung: @t3@] Verkohltes Holz.
+[Crafting: @t4@] Big exhaust pipe from steam engine.	[Herstellung: @t4@] Großes Auspuffrohr einer Dampfmaschine.
+[Crafting: @t4@] Common part of hydraulic installations.	[Herstellung: @t4@] Gängiges Bauteil hydraulischer Anlagen.
+[Crafting: @t4@] Complex self-loading gun system.	[Herstellung: @t4@] Komplexer Selbstlademechanismus.
+[Crafting: @t4@] Cylinder designed to hold bullets.	[Herstellung: @t4@] Trommel für Patronen.
+[Crafting: @t4@] Does it still work?	[Herstellung: @t4@] Ob das noch funktioniert?
+[Crafting: @t4@] For navigation and reconnaissance.	[Herstellung: @t4@] Für Navigation und Erkundung.
+[Crafting: @t4@] High quality handgun part.	[Herstellung: @t4@] Hochwertiges Pistolenteil.
+[Crafting: @t4@] Looks like it burst broken on shot.	[Herstellung: @t4@] Scheint beim Schuss geborsten zu sein.
+[Crafting: @t4@] Revolver stripped down to parts.	[Herstellung: @t4@] In Einzelteile zerlegter Revolver.
+[Crafting: @t5@]	[Herstellung: @t5@]
+[Crafting: @t5@] Arrangement of ropes and pulleys.	[Herstellung: @t5@] Anordnung aus Seilen und Rollen.
+[Crafting: @t5@] Big opened ring with a lock.	[Herstellung: @t5@] Großer offener Ring mit Verschluss.
+[Crafting: @t5@] Bigger spring, greater force.	[Herstellung: @t5@] Größere Feder, größere Kraft.
+[Crafting: @t5@] Large Cogs for heaviest machines.	[Herstellung: @t5@] Große Zahnräder für schwerste Maschinen.
+[Crafting: @t5@] Magnetic needle that points north.	[Herstellung: @t5@] Magnetnadel, die nach Norden zeigt.
+[Crafting: @t5@] Parts from a good watch.	[Herstellung: @t5@] Teile einer guten Uhr.
+[Crafting: @t5@] Popular in industrial quality devices	[Herstellung: @t5@] In hochwertigen Industriegeräten verbreitet.
+[Crafting: @t5@] Set of matching gears.	[Herstellung: @t5@] Satz passender Zahnräder.
+[Crafting: @t5@] Set of metal plates forming a box.	[Herstellung: @t5@] Metallplatten, die einen Kasten bilden.
+[Crafting: @t5@] Small, well as small as they go.	[Herstellung: @t5@] Klein. Kleiner geht es jedenfalls kaum.
+[Crafting: @t6@] Big thin metal plate, easy to form.	[Herstellung: @t6@] Großes, dünnes und leicht formbares Blech.
+[Crafting: @t6@] Its harder than steel!	[Herstellung: @t6@] Härter als Stahl!
+[Crafting: @t6@] Leftovers from tailoring.	[Herstellung: @t6@] Reste aus der Schneiderei.
+[Crafting: @t6@] Looks like metal, but it's not iron.	[Herstellung: @t6@] Sieht aus wie Metall, ist aber kein Eisen.
+[Crafting: @t6@] Quality metal popular among smiths.	[Herstellung: @t6@] Hochwertiges Metall, bei Schmieden beliebt.
+[Crafting: @t6@] Raw material requires processing.	[Herstellung: @t6@] Rohstoff zur Weiterverarbeitung.
+[Crafting: @t6@] Shiny high quality ore.	[Herstellung: @t6@] Glänzendes Erz von hoher Qualität.
+[Crafting: @t6@] Steel/copper wire on a spool.	[Herstellung: @t6@] Stahl- oder Kupferdraht auf einer Spule.
+[Crafting: @t6@] Sturdy plate of a steel alloy.	[Herstellung: @t6@] Stabile Platte aus einer Stahllegierung.
+[Crafting: @t6@] Well made hilt, comfortable to hold.	[Herstellung: @t6@] Gut gearbeiteter Griff, liegt bequem in der Hand.
+[Crafting: @t7@]	[Herstellung: @t7@]
+[Crafting: @t7@] Heat expand Mercury in Glass tube.	[Herstellung: @t7@] Bei Wärme dehnt sich das Quecksilber im Glasrohr aus.
+[Crafting: @t7@] Inflammation aid.	[Herstellung: @t7@] Hilft bei Entzündungen.
+[Crafting: @t7@] Mustard plasters.	[Herstellung: @t7@] Senfpflaster.
+[Crafting: @t7@] Popular amongst ladies.	[Herstellung: @t7@] Bei Damen beliebt.
+[Crafting: @t7@] Salt for harsh diseases.	[Herstellung: @t7@] Salz gegen schwere Krankheiten.
+[Crafting: @t7@] Used on skin, prevents infection.	[Herstellung: @t7@] Auf der Haut angewandt beugt es Infektionen vor.
+[Crafting: Quest][Valuable]	[Herstellung: Auftrag][Wertvoll]
+[Crafting]	[Herstellung]
+[Crafting] Cylindric Hat for upper class.	[Herstellung] Zylinder für die Oberschicht.
+[Crafting] Piece of cloth, too dirty for bandage.	[Herstellung] Stoffrest, zu schmutzig für einen Verband.
+[Food] It has no effect.	[Nahrung] Ohne Wirkung.
+[Gift]	[Geschenk]
+[Gift] Magickal essence in water.	[Geschenk] Magische Essenz in Wasser.
+[Gift] Staple of quality on your table.	[Geschenk] Ein Zeichen guten Geschmacks auf jeder Tafel.
+[Gift] Yum.	[Geschenk] Lecker.
+[Junk]	[Plunder]
+[Junk] Completely useless and inventors don't want it.	[Plunder] Völlig nutzlos. Selbst Erfinder wollen das nicht.
+[Junk] Device plays music when opened.	[Plunder] Spielt beim Öffnen Musik.
+[Junk] Drinking wine from the glass makes you upper class.	[Plunder] Wer Wein aus dem Glas trinkt, gehört zur Oberschicht.
+[Junk] Good and cheap fertilizer.	[Plunder] Guter, günstiger Dünger.
+[Junk] Healing herb used for asthma and neuralgia.	[Plunder] Heilkraut gegen Asthma und Nervenschmerzen.
+[Junk] Heavily worn gears with teared cogs. Unusable.	[Plunder] Verschlissene Zahnräder mit abgebrochenen Zähnen. Unbrauchbar.
+[Junk] Leftovers from Factory work.	[Plunder] Abfälle aus der Fabrik.
+[Junk] Looks decorative from afar.	[Plunder] Sieht von Weitem dekorativ aus.
+[Junk] Maybe a blacksmith will pay you for this.	[Plunder] Vielleicht zahlt ein Schmied noch etwas dafür.
+[Junk] Smells like lavender and spirit.	[Plunder] Riecht nach Lavendel und Alkohol.
+[Junk] Thieves must have grabbed whatever lied around.	[Plunder] Die Diebe haben wohl alles mitgenommen, was herumlag.
+[Junk] This Axe handle is completely broken.	[Plunder] Dieser Axtstiel ist völlig zerbrochen.
+[Junk] Useless without a table, just take the lamp.	[Plunder] Ohne Tisch nutzlos. Nimm einfach die Lampe.
+[LS]: pan · LT / RT: zoom	[LS]: verschieben · LT / RT: Zoom
+[Offering] Carved wooden statue.	[Opfergabe] Geschnitzte Holzfigur.
+[Offering] Cooled lump of magma.	[Opfergabe] Erkalteter Magmaklumpen.
+[Offering] Symbol of peace.	[Opfergabe] Zeichen des Friedens.
+[Offering] Works as a strong aphrodisiac.	[Opfergabe] Wirkt als starkes Liebesmittel.
+[Offering][Crafting: Quest]	[Opfergabe][Herstellung: Auftrag]
+[Offering][Valuable]	[Opfergabe][Wertvoll]
+[Offering][Valuable] Rare diamond, glossy and tar.	[Opfergabe][Wertvoll] Seltener Diamant, glänzend und pechschwarz.
+[Offering][Valuable] Rock with mineral formation inside.	[Opfergabe][Wertvoll] Stein mit einer Mineralbildung im Inneren.
+[Offering][Valuable] Silver Coin.	[Opfergabe][Wertvoll] Silbermünze.
+[Offering][Valuable] Unfaceted Ruby Gem.	[Opfergabe][Wertvoll] Ungeschliffener Rubin.
+[Quest]	[Auftrag]
+[Quest] @s5@:-1	[Auftrag] @s5@:-1
+[Quest] Ale you are supposed to get to Pollock Clan.	[Auftrag] Bier, das du dem Pollock-Clan bringen sollst.
+[Quest] Appears to be a regular potion.	[Auftrag] Scheint ein gewöhnlicher Trank zu sein.
+[Quest] Daring quest design...	[Auftrag] Gewagte Aufgabenstellung ...
+[Quest] Dwarven family heirlom is just a toy.	[Auftrag] Das Familienerbstück der Zwerge ist nur ein Spielzeug.
+[Quest] Elven skull should be a bit different.	[Auftrag] Ein Elfenschädel müsste etwas anders aussehen.
+[Quest] Essence formed from corpse of a Volar's Wisp.	[Auftrag] Essenz aus den Überresten eines Volar-Irrlichts.
+[Quest] Eye is seen in the middle.	[Auftrag] In der Mitte ist ein Auge zu sehen.
+[Quest] Found on a body on shipwreck	[Auftrag] Bei einer Leiche im Schiffswrack gefunden.
+[Quest] Functional photographic camera.	[Auftrag] Funktionstüchtiger Fotoapparat.
+[Quest] Important to someone who lost too much.	[Auftrag] Wichtig für jemanden, der zu viel verloren hat.
+[Quest] Just a clockwatch.	[Auftrag] Nur eine Uhr.
+[Quest] Lady with too much money found a hobby.	[Auftrag] Eine Dame mit zu viel Geld hat ein Hobby gefunden.
+[Quest] Legendary undead pirate hoarded this gold.	[Auftrag] Ein legendärer untoter Pirat hat dieses Gold gehortet.
+[Quest] Looks like a replica of elven statues.	[Auftrag] Sieht aus wie eine Nachbildung der Elfenstatuen.
+[Quest] MC:50	[Auftrag] MC:50
+[Quest] Madam Lil have her ways around upper class society.	[Auftrag] Madame Lil kennt sich in der feinen Gesellschaft aus.
+[Quest] Malloy has been waiting for this delivery.	[Auftrag] Malloy wartet schon auf diese Lieferung.
+[Quest] Matthew Jameson's lost ring.	[Auftrag] Matthew Jamesons verlorener Ring.
+[Quest] Miniaturized steam engine.	[Auftrag] Miniaturdampfmaschine.
+[Quest] Newspaper editorial on Arland-Tarant difficulties	[Auftrag] Leitartikel über die Spannungen zwischen Arland und Tarant.
+[Quest] Note from Maximillian.	[Auftrag] Notiz von Maximillian.
+[Quest] Now you can help the elven hunter escape.	[Auftrag] Jetzt kannst du dem Elfenjäger zur Flucht verhelfen.
+[Quest] Old book.	[Auftrag] Altes Buch.
+[Quest] Old boot from the silver mine, singular.	[Auftrag] Ein einzelner alter Stiefel aus der Silbermine.
+[Quest] Perfect for Halcyon's new altar.	[Auftrag] Wie geschaffen für Halcyons neuen Altar.
+[Quest] Photographic camera is wonder of technology.	[Auftrag] Der Fotoapparat ist ein Wunder der Technik.
+[Quest] Ring of the old lady in Dernholm.	[Auftrag] Ring der alten Dame in Dernholm.
+[Quest] Small sack of rubies.	[Auftrag] Kleiner Beutel voller Rubine.
+[Quest] Small trap to catch the giant.	[Auftrag] Kleine Falle für den Riesen.
+[Quest] Stolen painting from Tarant.	[Auftrag] Gestohlenes Gemälde aus Tarant.
+[Quest] Strongbox of Tavern owner.	[Auftrag] Geldkassette des Wirts.
+[Quest] That's the heaviest rock.	[Auftrag] Das ist der schwerste Stein.
+[Quest] There is no author or any name mentioned.	[Auftrag] Weder der Verfasser noch sonst ein Name ist angegeben.
+[Quest] There is something odd about these skulls.	[Auftrag] Mit diesen Schädeln stimmt etwas nicht.
+[Quest] Thieves underground wanna get their hands on it.	[Auftrag] Die Unterwelt will das unbedingt in die Finger bekommen.
+[Quest] This is just an empty book for you.	[Auftrag] Für dich ist es nur ein leeres Buch.
+[Quest] This might cause an affair.	[Auftrag] Das könnte einen Skandal auslösen.
+[Quest] This part will undo all the damage.	[Auftrag] Mit diesem Teil lässt sich der gesamte Schaden beheben.
+[Quest] This stone is covered in ancient dwarven runes.	[Auftrag] Dieser Stein ist mit uralten Zwergenrunen bedeckt.
+[Quest] This will protect you from Giant's rage.	[Auftrag] Schützt dich vor dem Zorn des Riesen.
+[Quest] Toone family members are valid recipients.	[Auftrag] Kann den Mitgliedern der Familie Toone übergeben werden.
+[Quest] Usable only by master locksmith.	[Auftrag] Nur von einem Meister im Schlösserknacken verwendbar.
+[Quest] You see a distorted reflection of your face.	[Auftrag] Du siehst dein verzerrtes Spiegelbild.
+[Quest] Yuck.	[Auftrag] Igitt.
+[Quest][Valuable] Goldbars are heavier than coins.	[Auftrag][Wertvoll] Goldbarren sind schwerer als Münzen.
+[Quest][Valuable] Ruby described in the book.	[Auftrag][Wertvoll] Der im Buch beschriebene Rubin.
+[Valuable]	[Wertvoll]
+[Valuable] It looks so cool.	[Wertvoll] Sieht toll aus.
+[Valuable] Locket with picture of a woman inside.	[Wertvoll] Medaillon mit dem Bild einer Frau.
+[Valuable] Looks magnificient.	[Wertvoll] Sieht prächtig aus.
+[Valuable] Unfaceted Diamond Gem.	[Wertvoll] Ungeschliffener Diamant.
+[Valuable] Unfaceted Emerald Gem.	[Wertvoll] Ungeschliffener Smaragd.
+[Valuable] Unfaceted Sapphire Gem.	[Wertvoll] Ungeschliffener Saphir.
+[Valuable] Wellmade watch, essential for upper class.	[Wertvoll] Gut gearbeitete Uhr, unverzichtbar für die Oberschicht.
+[Valuable][Offering]	[Wertvoll][Opfergabe]
+[Valuable][Offering] It looks so cool.	[Wertvoll][Opfergabe] Sieht toll aus.
+attribute not supported for a background	Attribut für einen Hintergrund nicht unterstützt
+en	de
+entries	Einträge
+entry	Eintrag
+expected +, -, *, /, min or max	+, -, *, /, min oder max erwartet
+fallback	Ersatz
+invalid multiplier or divisor (0..10; divisor cannot be zero)	ungültiger Faktor oder Divisor (0 bis 10, Divisor ungleich null)
+invalid number (-10000 to 10000)	ungültige Zahl (-10000 bis 10000)
+large	groß
+medium	mittel
+percentage must be between -99 and 1000	Prozentwert muss zwischen -99 und 1000 liegen
+small	klein
+text too long	Text zu lang
+too many effects	zu viele Effekte
+unexpected text after number	unerwarteter Text nach der Zahl
+unknown	unbekannt
+unknown attribute	unbekanntes Attribut
+“!” means the merchant is short on gold.	„!“ bedeutet, dass der Händler zu wenig Gold hat.

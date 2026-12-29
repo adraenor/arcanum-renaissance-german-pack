@@ -1,0 +1,12 @@
+/local/
+/dist/
+__pycache__/
+*.log
+*.exe
+*.dat
+*.zip
+*.tfaf
+*.tfai
+*.gsi
+# One-off conversion and local installation fixtures
+/tools/

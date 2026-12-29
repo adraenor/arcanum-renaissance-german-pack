@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:04,500
+Du hast Kerghan bei seinem Versuch unterstützt, alles Leben zu vernichten,
+
+2
+00:00:04,500 --> 00:00:10,020
+bist an seiner Seite nach Arcanum zurückgekehrt und hast das Leben ausgerottet.
+
+3
+00:00:10,020 --> 00:00:13,000
+Danach hat sich Kerghan gegen dich gewandt.
+
+4
+00:00:13,000 --> 00:00:18,300
+In dem anschließenden Kampf hast du ihn knapp besiegt, aber um einen hohen Preis.
+
+5
+00:00:18,300 --> 00:00:23,374
+Nun sitzt du auf den Ruinen von Arcanum und wartest auf das Ende.

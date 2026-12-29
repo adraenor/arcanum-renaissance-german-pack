@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:03,800
+Weil du Jongle Dunne die geheime Zutat brachtest,
+
+2
+00:00:03,800 --> 00:00:07,600
+konnte er sein alchemistisches Verfahren vervollkommen und
+
+3
+00:00:07,600 --> 00:00:11,500
+fand schließlich eine Methode, um Gold aus Blei zu machen.
+
+4
+00:00:11,500 --> 00:00:16,015
+Es versteht sich von selbst, dass er der reichste Mann Arcanums wurde.

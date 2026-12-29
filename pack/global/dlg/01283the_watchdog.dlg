@@ -1,0 +1,22 @@
+{1}{Ich fürchte, Ihr habt Euch im Haus geirrt, Sire.  Ihr solltet wohl besser gehen.}{Ich fürchte, Ihr habt Euch im Haus geirrt, Madame.  Ihr solltet wohl besser gehen.}{}{}{}{}
+{2}{Mir wurde ein Brief mit dieser Anschrift darauf gegeben ...}{}{5}{gf2112 1}{10}{}
+{3}{Ich bin wegen des Bildes hier ...}{}{5}{ru2148}{20}{}
+{4}{Ich bin wegen des Bildes hier ...}{}{5}{ru-2148, ru2197}{20}{}
+{5}{Tut mir Leid.  Ich werde Euch nicht mehr belästigen.  Guten Tag.}{}{5}{}{0}{}
+{6}{Äh ... ich bringen Brief her ...}{}{-4}{gf2112 1}{10}{}
+{7}{E:}{}{-4}{}{0}{}
+{10}{[Der Halb-Oger baut sich vor dir auf, funkelt dich an.]  Jaaa?  Und warum kommt Ihr damit hierher?}{[Der Halb-Oger baut sich vor dir auf, funkelt dich an.]  Jaaa?  Und warum kommt Ihr damit hierher?}{}{}{}{}
+{11}{Äh ... Ich bin mir nicht ganz sicher.  Vielleicht könnt Ihr es mir ja sagen?}{}{5}{}{}{co, fl 16}
+{12}{Ich bin wegen des Bildes hier ...}{}{5}{ru2148}{20}{}
+{13}{Ich bin wegen des Bildes hier ...}{}{5}{ru-2148, ru2197}{20}{}
+{14}{Ich bin wegen des Bildes hier ...}{}{5}{ru-2148, ru-2197, gf2111 1}{20}{}
+{15}{Äh ... ich nix wissen ... Ihr mich sagen!}{}{-4}{}{}{co, fl 16}
+{16}{Falsche Antwort.  Jetzt werdet Ihr sterben ...}{Falsche Antwort.  Jetzt werdet Ihr sterben ...}{}{}{}{}
+{20}{[Der Halb-Oger sieht unsicher aus.  Er stottert ...]  Wer ...?  Ich meine, ich dachte ... wer seid Ihr?  Woher wisst Ihr von dem Bild?}{[Der Halb-Oger sieht unsicher aus.  Er stottert ...]  Wer ...?  Ich meine, ich dachte ... wer seid Ihr?  Woher wisst Ihr von dem Bild?}{}{}{}{}
+{21}{Beruhigt Euch, Freund.  Rorry Limes schickt mich ...}{}{5}{ru2148}{25}{}
+{22}{Beruhigt Euch, Freund.  Rorry Limes schickt mich ...}{}{5}{ru-2148, gf2111 1, gf2112 1}{25}{}
+{23}{Hab in der Zeitung davon gelesen.  Dachte, ich schau mal vorbei ...}{}{5}{gf2110 1}{}{co, fl 16}
+{24}{E:}{}{5}{}{}{co, fl 16}
+{25}{[Er wirkt erleichtert.]  Richtig.  Also gut.  Rorry hat Euch geschickt.  Hier ... nehmt. [Er gibt dir einen Schlüssel.]  Es ist da hinten ...}{[Er wirkt erleichtert.]  Richtig.  Also gut.  Rorry hat Euch geschickt.  Hier ... nehmt. [Er gibt dir einen Schlüssel.]  Es ist da hinten ...}{}{}{}{in -4408, lf1 1}
+{26}{Natürlich.  Vielen Dank ...}{}{5}{}{0}{}
+{27}{Grüßt Rorry von mir ...}{Grüßt Rorry von mir ...}{}{}{}{}
