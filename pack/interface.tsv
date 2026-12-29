@@ -1265,3 +1265,59 @@ unexpected text after number	unerwarteter Text nach der Zahl
 unknown	unbekannt
 unknown attribute	unbekanntes Attribut
 “!” means the merchant is short on gold.	„!“ bedeutet, dass der Händler zu wenig Gold hat.
+%s more space is needed.	Es fehlen %s.
+%s of %s	%s von %s
+%u MB	%u MB
+%u.%u GB	%u,%u GB
+Cancel %d%%	Abbrechen: %d%%
+Checking…	Wird geprüft …
+Created on this computer, 5 to 10 min	Werden auf diesem Computer erstellt, 5 bis 10 min
+D-pad: choose, change size  ·  %s: select  ·  %s: play	Steuerkreuz: wählen, Größe ändern  ·  %s: bestätigen  ·  %s: spielen
+Delete %s	Löschen: %s
+Delete %s?	%s löschen?
+Deleting…	Wird gelöscht …
+Download %s	Herunterladen: %s
+Download. %s suits this screen	Passt zum Bildschirm: %s
+Download. Best for this screen: %s	Empfohlen: %s
+Downloading	Download
+Downloading in the background	Download im Hintergrund
+Free %s	Frei: %s
+Free space could not be checked. Trying again…	Der freie Speicherplatz konnte nicht geprüft werden. Neuer Versuch …
+HD files cannot be installed safely on this type of drive.	HD-Dateien lassen sich auf diesem Laufwerkstyp nicht sicher installieren.
+If you continue without installing, you will not be asked again. You can download later in Options > Graphics.	Wenn du ohne Installation fortfährst, wirst du nicht mehr gefragt. Du kannst die Dateien später unter Optionen > Grafik herunterladen.
+If you stop, the maps already made are kept.	Wenn du abbrichst, bleiben die fertigen Karten erhalten.
+Improve graphics?	Grafik verbessern?
+Improved graphics	Verbesserte Grafik
+Improved graphics files	Dateien der verbesserten Grafik
+In HD: %s.	In HD: %s.
+Local maps	Ortskarten
+Manage files…	Dateien verwalten …
+Movies	Filme
+Movies %s	Filme %s
+No connection	Keine Verbindung
+No connection. The downloaded part is kept.	Keine Verbindung. Der heruntergeladene Teil bleibt erhalten.
+Not enough disk space.	Nicht genug Speicherplatz.
+Not installed	Nicht installiert
+Nothing can be downloaded: the system did not start ArcanumModern/hd/hd-media-helper. Allow it to run, then start the game again.	Download nicht möglich: Das System hat ArcanumModern/hd/hd-media-helper nicht gestartet. Erlaube die Ausführung und starte das Spiel neu.
+Nothing is available for download yet.	Noch steht nichts zum Herunterladen bereit.
+Pictures	Bilder
+Prepare %s	Vorbereiten: %s
+Preparing improved graphics	Verbesserte Grafik wird vorbereitet
+Ready	Fertig
+Refusing deletes %s already received.	Ablehnen löscht %s bereits geladene Daten.
+Refusing or changing the size deletes %s already received.	Ablehnen oder eine andere Größe löscht %s bereits geladene Daten.
+Suits this screen	Passt zu diesem Bildschirm
+The downloaded file is damaged.	Die heruntergeladene Datei ist beschädigt.
+The files could not be deleted.	Die Dateien konnten nicht gelöscht werden.
+The movies need %s more space. The pictures will be installed now.	Für die Filme fehlen %s. Die Bilder werden jetzt installiert.
+The places you walk through keep their original graphics.	Die Orte, die du durchquerst, behalten ihre Originalgrafik.
+Total %s  ·  Free %s	Gesamt: %s  ·  Frei: %s
+Try again	Erneut versuchen
+Without movies	Ohne Filme
+You can change this later in Options > Graphics.	Du kannst das später unter Optionen > Grafik ändern.
+You can play now: the download continues in the background.	Du kannst schon spielen: Der Download läuft im Hintergrund weiter.
+You can play. To continue the download, open Options > Graphics.	Du kannst spielen. Um den Download fortzusetzen, öffne Optionen > Grafik.
+about %d min left	noch etwa %d min
+movies	Filme
+portraits	Porträts
+story slides	Bilder zur Geschichte
