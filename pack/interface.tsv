@@ -462,6 +462,8 @@ After:	Danach:
 All	Alle
 Allows use of the picklocks skill.	Ermöglicht den Einsatz von Schlösser knacken.
 Allows you to teleport to known locations.	Ermöglicht die Teleportation zu bekannten Orten.
+Allies: AI	Team: KI
+Allies: you	Team: du
 Ally AI	Verbündeten-KI
 Already installed	Bereits installiert
 Already used	Bereits verwendet
@@ -767,6 +769,7 @@ Level cap	Levelgrenze
 Line %d: %s	Zeile %d: %s
 List changed. Please select again.	Liste geändert. Bitte erneut auswählen.
 Local archive	Lokales Archiv
+Log	Logbuch
 Log: modern-ui/.map-work/generation.log	Protokoll: modern-ui/.map-work/generation.log
 Low strength	Zu geringe Stärke
 Lowers light penalty TA scaled [Crafting]	Senkt den Dunkelheitsabzug je nach technischer Befähigung [Herstellung]

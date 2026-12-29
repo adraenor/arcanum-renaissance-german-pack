@@ -39,9 +39,10 @@ def verify(root):
         require(meta[k] == expected, k)
     require(tuple(map(int, meta['minimum'].split('.'))) >= (2, 7, 4), 'SRT minimum')
     raw = (root / 'interface.tsv').read_bytes()
-    require(check_catalogue(raw) == 1264, 'Incomplete interface')
+    require(check_catalogue(raw) == 1267, 'Incomplete interface')
     ui = dict(line.split('\t') for line in raw.decode().splitlines())
     require(ui['Play'] == 'Spielen' and ui['en'] == 'de', 'Wrong language')
+    require({'Allies: AI', 'Allies: you', 'Log'} <= ui.keys(), 'Missing combat controls')
     for key, value in ui.items():
         pad = r'\[(?:[A-Z]+[0-9]?|Right|Down|Up|Left|Steam|DeckX|View|D-pad)\]'
         require(re.findall(pad, key) == re.findall(pad, value), key)
