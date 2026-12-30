@@ -1283,7 +1283,8 @@ Downloading	Download
 Downloading in the background	Download im Hintergrund
 Free %s	Frei: %s
 Free space could not be checked. Trying again…	Der freie Speicherplatz konnte nicht geprüft werden. Neuer Versuch …
-HD files cannot be installed safely on this type of drive.	HD-Dateien lassen sich auf diesem Laufwerkstyp nicht sicher installieren.
+HD files cannot be installed safely on this type of drive.	HD-Texturen lassen sich auf diesem Laufwerkstyp nicht sicher installieren.
+HD textures cannot be installed safely on this type of drive.	HD-Texturen lassen sich auf diesem Laufwerkstyp nicht sicher installieren.
 If you continue without installing, you will not be asked again. You can download later in Options > Graphics.	Wenn du ohne Installation fortfährst, wirst du nicht mehr gefragt. Du kannst die Dateien später unter Optionen > Grafik herunterladen.
 If you stop, the maps already made are kept.	Wenn du abbrichst, bleiben die fertigen Karten erhalten.
 Improve graphics?	Grafik verbessern?
@@ -1334,7 +1335,7 @@ Delete?	Löschen?
 Download all	Alles laden
 Everything is installed  ·  Free %s	Alles installiert  ·  Frei: %s
 HD artwork	HD-Bilder
-HD files	HD-Dateien
+HD textures	HD-Texturen
 HD maps	HD-Karten
 HD movies	HD-Filme
 HD world textures	HD-Welttexturen
@@ -1345,7 +1346,7 @@ Off brings back the original look.	Ausgeschaltet sieht das Spiel aus wie im Orig
 Portraits, story slides	Porträts, Bilder zur Geschichte
 Press again to delete %s.	Zum Löschen von %s erneut drücken.
 Ready, %s	Fertig: %s
-The original look. HD files are kept.	Originalansicht. HD-Dateien bleiben erhalten.
+The original look. HD textures are kept.	Originalansicht. HD-Texturen bleiben erhalten.
 Turn on Improved graphics first.	Schalte zuerst die verbesserte Grafik ein.
 You can play during the download.	Du kannst während des Ladens spielen.
 On	Ein
