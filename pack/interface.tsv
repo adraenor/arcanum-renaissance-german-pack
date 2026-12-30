@@ -1296,6 +1296,8 @@ Movies	Filme
 Movies %s	Filme %s
 No connection	Keine Verbindung
 No connection. The downloaded part is kept.	Keine Verbindung. Der heruntergeladene Teil bleibt erhalten.
+High demand, try again later	Hohe Auslastung, bitte später versuchen
+The downloaded part is kept.	Der heruntergeladene Teil bleibt erhalten.
 Not enough disk space.	Nicht genug Speicherplatz.
 Not installed	Nicht installiert
 Nothing can be downloaded: the system did not start ArcanumModern/hd/hd-media-helper. Allow it to run, then start the game again.	Download nicht möglich: Das System hat ArcanumModern/hd/hd-media-helper nicht gestartet. Erlaube die Ausführung und starte das Spiel neu.
