@@ -1338,7 +1338,7 @@ HD artwork	HD-Bilder
 HD textures	HD-Texturen
 HD maps	HD-Karten
 HD movies	HD-Filme
-HD world textures	HD-Welttexturen
+HD world	HD-Welt
 Incomplete, %s	Unvollständig: %s
 Installed, %s	Installiert: %s
 Not available yet	Noch nicht verfügbar
@@ -1351,10 +1351,10 @@ Turn on Improved graphics first.	Schalte zuerst die verbesserte Grafik ein.
 You can play during the download.	Du kannst während des Ladens spielen.
 On	Ein
 Off	Aus
-HD textures are not available yet.	HD-Texturen sind noch nicht verfügbar.
-This display mode does not support HD textures.	Dieser Anzeigemodus unterstützt keine HD-Texturen.
+The HD world is not available yet.	Die HD-Welt ist noch nicht verfügbar.
+This display mode does not support the HD world.	Dieser Anzeigemodus unterstützt die HD-Welt nicht.
 HD rendering will resume after the display resets.	Die HD-Darstellung kehrt nach dem Zurücksetzen der Anzeige zurück.
 Using original textures while the HD scene is prepared.	Originaltexturen, bis die HD-Szene vorbereitet ist.
-Using original textures: HD textures are unavailable.	Originaltexturen: HD-Texturen sind nicht verfügbar.
+Using original textures: the HD world is unavailable.	Originaltexturen: Die HD-Welt ist nicht verfügbar.
 Using original textures: not enough memory for HD.	Originaltexturen: zu wenig Speicher für HD.
 Using original textures: this scene does not support HD.	Originaltexturen: Diese Szene unterstützt kein HD.
