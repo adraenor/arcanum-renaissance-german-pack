@@ -4,8 +4,8 @@
   "name": "Deutsch",
   "author": "Deutsche Arcanum-Lokalisierung und Mitwirkende von Arcanum Renaissance",
   "license": "Siehe notices/credits.txt",
-  "version": "1.0.0",
-  "minimum": "2.7.4",
+  "version": "1.0.1",
+  "minimum": "2.8.1",
   "maximum": "2.99.99",
   "editions": [
     "en"

@@ -4,13 +4,13 @@ Das Sprachpaket für die englische Ausgabe von Arcanum enthält die deutschen Te
 
 ## Installation
 
-Du brauchst [Arcanum Renaissance](https://github.com/adraenor/arcanum-modern/releases/latest) **ab Version 2.7.4**. Version 2.7.3 kann das Spiel aktualisieren, unterstützt aber noch keine Sprachpakete mit Untertiteln.
+Du brauchst [Arcanum Renaissance](https://github.com/adraenor/arcanum-modern/releases/latest) **ab Version 2.8.1**. Version 2.7.3 kann das Spiel aktualisieren, unterstützt aber noch keine Sprachpakete mit Untertiteln.
 
 1. Installiere über den Launcher den UAP 2.0.2 mit **Base** und **Race Mod** sowie die Hotfixes 1.2.0.
 2. Öffne **Game language** und wähle **Deutsch** mit der Option **Download**. Falls der Eintrag fehlt, wähle **Manage languages… → Refresh**.
 3. Starte das Spiel mit **Spielen**. Unter **Spielsprache** kannst du mit **English · Originalausgabe** wieder zu Englisch wechseln.
 
-Für die Offline-Installation lade [arcanum-de-1.0.0.zip](https://github.com/adraenor/arcanum-renaissance-german-pack/releases/download/v1.0.0/arcanum-de-1.0.0.zip) herunter. Kopiere die ZIP-Datei ungeöffnet nach `modern-ui/language-packs/`. Öffne **Game language → Manage languages…**, wähle die Datei mit den Pfeiltasten und klicke auf **Import**. Wähle anschließend **Deutsch**.
+Für die Offline-Installation lade [arcanum-de-1.0.1.zip](https://github.com/adraenor/arcanum-renaissance-german-pack/releases/download/v1.0.1/arcanum-de-1.0.1.zip) herunter. Kopiere die ZIP-Datei ungeöffnet nach `modern-ui/language-packs/`. Öffne **Game language → Manage languages…**, wähle die Datei mit den Pfeiltasten und klicke auf **Import**. Wähle anschließend **Deutsch**.
 
 ## Umfang und Grenzen
 
