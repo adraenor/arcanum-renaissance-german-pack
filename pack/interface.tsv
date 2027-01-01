@@ -1453,3 +1453,6 @@ Dialogue background	Dialoghintergrund
 Wood	Holz
 Transparent	Transparent
 Show dialogue text without panels obscuring characters.	Zeigt den Dialogtext an, ohne die Figuren durch Textfelder zu verdecken.
+Points spent %d/5 · Rank %d/20 · Modifier %+d	Vergebene Punkte %d/5 · Rang %d/20 · Modifikator %+d
+Next point · Requires %s %d · Gain %+d	Nächster Punkt · Erfordert %s %d · Zuwachs %+d
+No immediate gain. Repeat the action to spend the point.	Kein sofortiger Zuwachs. Aktion wiederholen, um den Punkt auszugeben.
