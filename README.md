@@ -10,7 +10,7 @@ Du brauchst [Arcanum Renaissance](https://github.com/adraenor/arcanum-modern/rel
 2. Öffne **Game language** und wähle **Deutsch** mit der Option **Download**. Falls der Eintrag fehlt, wähle **Manage languages… → Refresh**.
 3. Starte das Spiel mit **Spielen**. Unter **Spielsprache** kannst du mit **English · Originalausgabe** wieder zu Englisch wechseln.
 
-Für die Offline-Installation lade [arcanum-de-1.0.1.zip](https://github.com/adraenor/arcanum-renaissance-german-pack/releases/download/v1.0.1/arcanum-de-1.0.1.zip) herunter. Kopiere die ZIP-Datei ungeöffnet nach `modern-ui/language-packs/`. Öffne **Game language → Manage languages…**, wähle die Datei mit den Pfeiltasten und klicke auf **Import**. Wähle anschließend **Deutsch**.
+Für die Offline-Installation lade [arcanum-de-1.0.2.zip](https://github.com/adraenor/arcanum-renaissance-german-pack/releases/download/v1.0.2/arcanum-de-1.0.2.zip) herunter. Kopiere die ZIP-Datei ungeöffnet nach `modern-ui/language-packs/`. Öffne **Game language → Manage languages…**, wähle die Datei mit den Pfeiltasten und klicke auf **Import**. Wähle anschließend **Deutsch**.
 
 ## Umfang und Grenzen
 
